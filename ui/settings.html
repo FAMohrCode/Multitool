@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multitool - Settings</title>
+    <link rel="stylesheet" href="src/style/style.css">
+    <link rel="stylesheet" href="src/style/nav.css">
+    <link rel="stylesheet" href="src/style/settings.css">
+</head>
+<body>
+    <h1>Settings</h1>
+    <!-- Back-Button -->
+    <div class="top_left_container" id="back">
+        <img src="src/img/arrow_back.png" alt="Back">
+    </div>
+    <div class="options-menu">
+        <form id="settingsForm">
+            <!-- Volume -->
+            <label>
+                Lautstärke:
+                <input type="range" id="volume" min="0" max="100" value="50">
+            </label>
+
+            <!-- Animationen -->
+            <label class="custom-checkbox">
+                Animationen
+                <input type="checkbox" id="animations" checked>
+                <span></span>
+            </label>
+
+            <!-- Dark/Light Mode -->
+            <label>
+                Dark Mode:
+                <label class="switch">
+                    <input type="checkbox" id="darkMode">
+                    <span class="slider round"></span>
+                </label>
+            </label>
+
+            <!-- Language -->
+            <label class="language-label">
+                Sprache:
+                <select id="language">
+                    <option value="de">Deutsch</option>
+                    <option value="en">English</option>
+                    <option value="es">Español</option>
+                </select>
+            </label>
+
+            <button type="button" id="saveBtn">Speichern</button>
+        </form>
+    </div>
+
+    <script src="src/script/app.js"></script>
+    <script src="src/script/settings.js"></script>
+    <script src="src/script/back_button.js"></script>
+</body>
+</html>
