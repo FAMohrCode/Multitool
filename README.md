@@ -1,8 +1,13 @@
 # Multitool
 
-Ein kleines Desktop‑Tool mit Web‑UI.  
+- Entwickler: Felix Mohr / FAMohr
+- Jahr: 2026
+- Programmiersprachen: JS, Python
+
+Ein kleines Desktop‑Tool mit Web‑UI. Es soll verschidende Dinge automatisieren und vereinfachen. es soll Helfen E-Mails tz verfassen oder einfach einen Würfel simulieren. von bis soll alles möglich sein.  
 Backend in Python (PyWebView + Qt), Frontend in HTML/CSS/JS.
 
+---
 ## Was es kann (aktuell)
 - Startscreen mit Kategorien: Random Generators, Creativ Tools, Organization, Technology, Games
 - Settings‑Seite mit:
@@ -12,6 +17,7 @@ Backend in Python (PyWebView + Qt), Frontend in HTML/CSS/JS.
   - Sprache (Select)
 - Einstellungen werden als JSON gespeichert
 
+---
 ## Projektstruktur
 - `main.py`  
   Startet das Fenster und lädt die UI.
@@ -22,6 +28,7 @@ Backend in Python (PyWebView + Qt), Frontend in HTML/CSS/JS.
 - `settings.json`  
   Gespeicherte Einstellungen.
 
+---
 ## Setup & Start
 ```bash
 # Create and load .venv 
@@ -47,7 +54,3 @@ python main.py
 - Die UI lädt lokal aus `ui/index.html`.
 - Änderungen am Frontend sind sofort sichtbar, sobald du das Programm neu startest.
 
-## Roadmap (optional)
-- Kategorien mit echten Tools füllen
-- Settings beim Start aus `settings.json` laden
-- Mehr UI‑Seiten für einzelne Tools

@@ -1,10 +1,11 @@
-/* --- Top-Left Back Button --- */
+/* --- Top-Left Button --- */
 .top_left_container {
     position: fixed;
     top: 1rem;
     left: 1rem;
     height: 3rem;
     width: 3rem;
+    z-index: 10;
     cursor: pointer;
     display: flex;
     justify-content: center;
@@ -25,12 +26,15 @@
     transform: scale(0.95);
 }
 
+
+/* --- Top-Right Button --- */
 .top_right_container {
     position: fixed;     
     top: 1rem;          
     right: 1rem;        
     height: 3rem;
     width: 3rem;
+    z-index: 10;
     cursor: pointer;
     display: flex;
     justify-content: center;

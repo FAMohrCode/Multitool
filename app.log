@@ -796,3 +796,620 @@
 [2026-02-03 14:09:05] [INFO] [PY] 'window' is starting...!
 [2026-02-03 14:09:10] [INFO] [PY] 'window' is closed!
 [2026-02-03 14:09:10] [INFO] [PY] end
+[2026-02-03 14:26:37] [INFO] [PY] 'window' is starting...!
+[2026-02-03 14:26:40] [INFO] [JS] Random Generators Button clicked!
+[2026-02-03 14:26:40] [INFO] [PY] api - random_gen
+[2026-02-03 14:26:40] [INFO] [JS] Technology Button clicked!
+[2026-02-03 14:26:40] [INFO] [PY] api - technology
+[2026-02-03 14:26:40] [INFO] [JS] Games Button clicked!
+[2026-02-03 14:26:40] [INFO] [PY] api - games
+[2026-02-03 14:26:43] [INFO] [JS] Creativ Tools Button clicked!
+[2026-02-03 14:26:43] [INFO] [PY] api - creativ_tools
+[2026-02-03 14:26:44] [INFO] [JS] Random Generators Button clicked!
+[2026-02-03 14:26:44] [INFO] [PY] api - random_gen
+[2026-02-03 14:26:45] [INFO] [JS] Organization Button clicked!
+[2026-02-03 14:26:45] [INFO] [PY] api - organization
+[2026-02-03 14:26:46] [INFO] [PY] 'window' is closed!
+[2026-02-03 14:26:46] [INFO] [PY] end
+[2026-02-03 16:04:08] [INFO] [PY] 'window' is starting...!
+[2026-02-03 16:04:13] [INFO] [PY] 'window' is closed!
+[2026-02-03 16:04:13] [INFO] [PY] end
+[2026-02-03 16:23:02] [INFO] [PY] 'window' is starting...!
+[2026-02-03 16:23:05] [INFO] [JS] Random Generators Button clicked!
+[2026-02-03 16:23:05] [INFO] [PY] api - random_gen
+[2026-02-03 16:23:19] [INFO] [JS] Navigating to index page
+[2026-02-03 16:23:33] [INFO] [JS] Exit Button clicked!
+[2026-02-03 16:23:33] [INFO] [PY] api - exit
+[2026-02-03 16:23:33] [INFO] [PY] 'window' can be closed!
+[2026-02-03 16:23:33] [INFO] [PY] 'window' is closed!
+[2026-02-03 16:23:33] [INFO] [PY] end
+[2026-02-03 16:25:23] [INFO] [PY] 'window' is starting...!
+[2026-02-03 16:25:27] [INFO] [JS] Navigating to settings page
+[2026-02-03 16:25:30] [INFO] [JS] Navigating to index page
+[2026-02-03 16:25:33] [INFO] [JS] Navigating to random_gen page
+[2026-02-03 16:25:36] [INFO] [JS] Navigating to creativ_tools page
+[2026-02-03 16:25:41] [INFO] [PY] 'window' is closed!
+[2026-02-03 16:25:41] [INFO] [PY] end
+[2026-02-03 17:11:41] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:11:43] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:11:44] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:11:56] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:11:56] [INFO] [PY] end
+[2026-02-03 17:12:47] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:12:50] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:12:51] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:12:55] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:12:55] [INFO] [PY] end
+[2026-02-03 17:13:16] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:13:20] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:13:23] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:13:27] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:13:27] [INFO] [PY] end
+[2026-02-03 17:13:47] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:13:49] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:13:50] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:13:57] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:13:57] [INFO] [PY] end
+[2026-02-03 17:14:34] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:14:36] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:14:36] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:14:54] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:14:54] [INFO] [PY] end
+[2026-02-03 17:15:07] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:15:09] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:15:11] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:15:14] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:15:14] [INFO] [PY] end
+[2026-02-03 17:20:15] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:20:17] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:20:18] [INFO] [JS] Navigating to rnd_num.html page
+[2026-02-03 17:20:21] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:20:21] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:20:21] [INFO] [PY] api - get_first_names
+[2026-02-03 17:20:22] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:23] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:24] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:24] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:24] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:25] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:25] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:26] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:27] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:27] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:28] [INFO] [JS] Navigating to index.html page
+[2026-02-03 17:20:29] [INFO] [JS] Exit Button clicked!
+[2026-02-03 17:20:29] [INFO] [PY] api - exit
+[2026-02-03 17:20:29] [INFO] [PY] 'window' can be closed!
+[2026-02-03 17:20:29] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:20:29] [INFO] [PY] end
+[2026-02-03 17:20:49] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:20:50] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:20:51] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:20:51] [INFO] [PY] api - get_first_names
+[2026-02-03 17:20:52] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:52] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:53] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:53] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:53] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:53] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:54] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:54] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:54] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:54] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:55] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:55] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:56] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:56] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:57] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:57] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:20:59] [INFO] [JS] Navigating to index.html page
+[2026-02-03 17:20:59] [INFO] [JS] Exit Button clicked!
+[2026-02-03 17:20:59] [INFO] [PY] api - exit
+[2026-02-03 17:20:59] [INFO] [PY] 'window' can be closed!
+[2026-02-03 17:20:59] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:20:59] [INFO] [PY] end
+[2026-02-03 17:21:38] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:21:40] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:21:41] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:21:41] [INFO] [PY] api - get_first_names
+[2026-02-03 17:21:46] [INFO] [JS] Navigating to index.html page
+[2026-02-03 17:21:47] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:21:48] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:21:48] [INFO] [PY] api - get_first_names
+[2026-02-03 17:21:54] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:21:54] [INFO] [PY] end
+[2026-02-03 17:21:55] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:21:57] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:21:59] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:21:59] [INFO] [PY] api - get_first_names
+[2026-02-03 17:22:05] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:22:05] [INFO] [PY] end
+[2026-02-03 17:22:58] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:22:59] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:23:00] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:23:00] [INFO] [PY] api - get_first_names
+[2026-02-03 17:23:03] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:23:03] [INFO] [PY] end
+[2026-02-03 17:23:20] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:23:22] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:23:23] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:23:23] [INFO] [PY] api - get_first_names
+[2026-02-03 17:23:23] [INFO] [PY] api - get_last_names
+[2026-02-03 17:23:24] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:23:29] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:23:30] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:23:30] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:23:31] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:23:31] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:23:32] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:23:32] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:23:32] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:23:33] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:23:33] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:23:34] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:23:34] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:23:34] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:23:35] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:23:35] [INFO] [PY] end
+[2026-02-03 17:24:47] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:24:48] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:24:49] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:24:49] [INFO] [PY] api - get_first_names
+[2026-02-03 17:24:49] [INFO] [JS] First names loaded successfully.
+[2026-02-03 17:24:49] [INFO] [PY] api - get_last_names
+[2026-02-03 17:24:49] [INFO] [JS] Last names loaded successfully.
+[2026-02-03 17:24:50] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:24:52] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:24:52] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:24:53] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:24:53] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:24:53] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:24:54] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:24:54] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:24:54] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:24:55] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:24:55] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:24:55] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:24:55] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:24:55] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:24:55] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:24:56] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:24:56] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:25:05] [INFO] [JS] Navigating to index.html page
+[2026-02-03 17:25:07] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:25:08] [INFO] [JS] Navigating to rnd_num.html page
+[2026-02-03 17:25:10] [INFO] [JS] Generate Random Number Button clicked!
+[2026-02-03 17:25:11] [INFO] [JS] Generate Random Number Button clicked!
+[2026-02-03 17:25:12] [INFO] [JS] Generate Random Number Button clicked!
+[2026-02-03 17:25:13] [INFO] [JS] Generate Random Number Button clicked!
+[2026-02-03 17:25:14] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:25:15] [INFO] [JS] Navigating to rnd_pass.html page
+[2026-02-03 17:25:19] [INFO] [JS] Generate Password Button clicked!
+[2026-02-03 17:25:25] [INFO] [JS] Generate Password Button clicked!
+[2026-02-03 17:25:29] [INFO] [JS] Generate Password Button clicked!
+[2026-02-03 17:25:30] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:25:38] [INFO] [JS] Navigating to index.html page
+[2026-02-03 17:25:40] [INFO] [JS] Navigating to settings.html page
+[2026-02-03 17:25:42] [INFO] [JS] Navigating to index.html page
+[2026-02-03 17:25:42] [INFO] [JS] Exit Button clicked!
+[2026-02-03 17:25:42] [INFO] [PY] api - exit
+[2026-02-03 17:25:42] [INFO] [PY] 'window' can be closed!
+[2026-02-03 17:25:42] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:25:42] [INFO] [PY] end
+[2026-02-03 17:29:31] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:29:33] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:29:35] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:29:44] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:29:44] [INFO] [PY] end
+[2026-02-03 17:30:05] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:30:06] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:30:07] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:30:12] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:30:12] [INFO] [PY] end
+[2026-02-03 17:30:23] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:30:24] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:30:26] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:30:46] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:30:46] [INFO] [PY] end
+[2026-02-03 17:31:44] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:31:46] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:31:52] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:31:52] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 17:31:59] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:31:59] [INFO] [PY] end
+[2026-02-03 17:32:21] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:32:23] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:32:25] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:32:25] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 17:32:25] [ERROR] [JS] Failed to load first names.
+[2026-02-03 17:32:25] [INFO] [JS] Navigating to index.html page
+[2026-02-03 17:32:42] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:32:42] [INFO] [PY] end
+[2026-02-03 17:33:20] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:35:37] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:35:38] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:35:38] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 17:35:38] [INFO] [PY] api - get_first_names
+[2026-02-03 17:35:38] [INFO] [JS] First names loaded successfully.
+[2026-02-03 17:35:38] [INFO] [JS] Loading last names from API...
+[2026-02-03 17:35:45] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:35:45] [INFO] [PY] end
+[2026-02-03 17:35:48] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:35:50] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:35:51] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:35:51] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 17:35:51] [INFO] [PY] api - get_first_names
+[2026-02-03 17:35:51] [INFO] [JS] First names loaded successfully.
+[2026-02-03 17:35:51] [INFO] [JS] Loading last names from API...
+[2026-02-03 17:35:56] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:35:56] [INFO] [PY] end
+[2026-02-03 17:36:16] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:36:17] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:36:23] [INFO] [JS] Navigating to rnd_num.html page
+[2026-02-03 17:36:25] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:36:26] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:36:26] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 17:36:26] [INFO] [PY] api - get_first_names
+[2026-02-03 17:36:26] [INFO] [JS] First names loaded successfully.
+[2026-02-03 17:36:26] [INFO] [JS] Loading last names from API...
+[2026-02-03 17:36:44] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:36:44] [INFO] [PY] end
+[2026-02-03 17:37:48] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:37:50] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:37:52] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:37:52] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 17:37:52] [INFO] [PY] api - get_first_names
+[2026-02-03 17:37:52] [INFO] [JS] First names loaded successfully.
+[2026-02-03 17:37:52] [INFO] [JS] Loading last names from API...
+[2026-02-03 17:37:52] [INFO] [PY] api - get_last_names
+[2026-02-03 17:37:52] [INFO] [JS] Last names loaded successfully.
+[2026-02-03 17:37:55] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:37:57] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:37:59] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:37:59] [INFO] [PY] end
+[2026-02-03 17:38:13] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:38:16] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:38:21] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:38:21] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 17:38:21] [INFO] [PY] api - get_first_names
+[2026-02-03 17:38:21] [INFO] [JS] Loading last names from API...
+[2026-02-03 17:38:21] [INFO] [JS] First names loaded successfully.
+[2026-02-03 17:38:21] [INFO] [PY] api - get_last_names
+[2026-02-03 17:38:21] [ERROR] [JS] Failed to load last names.
+[2026-02-03 17:38:21] [INFO] [JS] Navigating to index.html page
+[2026-02-03 17:38:33] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:38:33] [INFO] [PY] end
+[2026-02-03 17:39:25] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:39:29] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:39:30] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:39:30] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 17:39:30] [INFO] [PY] api - get_first_names
+[2026-02-03 17:39:30] [INFO] [JS] First names loaded successfully.
+[2026-02-03 17:39:30] [INFO] [JS] Loading last names from API...
+[2026-02-03 17:39:30] [INFO] [PY] api - get_last_names
+[2026-02-03 17:39:30] [ERROR] [JS] Failed to load last names.
+[2026-02-03 17:39:30] [INFO] [JS] Navigating to index.html page
+[2026-02-03 17:39:35] [INFO] [JS] Navigating to index.html page
+[2026-02-03 17:39:38] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:39:38] [INFO] [PY] end
+[2026-02-03 17:40:25] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:40:26] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:40:27] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:40:27] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 17:40:27] [INFO] [PY] api - get_first_names
+[2026-02-03 17:40:27] [INFO] [JS] First names loaded successfully.
+[2026-02-03 17:40:27] [INFO] [JS] Loading last names from API...
+[2026-02-03 17:40:27] [INFO] [PY] api - get_last_names
+[2026-02-03 17:40:27] [ERROR] [JS] Failed to load last names.
+[2026-02-03 17:40:27] [INFO] [JS] Navigating to index.html page
+[2026-02-03 17:40:30] [INFO] [JS] Navigating to index.html page
+[2026-02-03 17:41:29] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:41:29] [INFO] [PY] end
+[2026-02-03 17:41:30] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:41:31] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:41:35] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:41:35] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 17:41:35] [INFO] [PY] api - get_first_names
+[2026-02-03 17:41:35] [INFO] [JS] First names loaded successfully.
+[2026-02-03 17:41:35] [INFO] [JS] Loading last names from API...
+[2026-02-03 17:41:35] [INFO] [PY] api - get_last_names
+[2026-02-03 17:41:35] [ERROR] [JS] Failed to load last names.
+[2026-02-03 17:41:38] [INFO] [JS] Navigating to index.html page
+[2026-02-03 17:41:42] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:41:42] [INFO] [PY] end
+[2026-02-03 17:41:50] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:41:51] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:41:51] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:41:51] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 17:41:51] [INFO] [PY] api - get_first_names
+[2026-02-03 17:41:51] [INFO] [JS] First names loaded successfully.
+[2026-02-03 17:41:51] [INFO] [JS] Loading last names from API...
+[2026-02-03 17:41:51] [INFO] [PY] api - get_last_names
+[2026-02-03 17:41:51] [ERROR] [JS] Failed to load last names.
+[2026-02-03 17:41:54] [INFO] [JS] Navigating to index.html page
+[2026-02-03 17:41:58] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:41:58] [INFO] [PY] end
+[2026-02-03 17:42:44] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:42:45] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:42:46] [INFO] [JS] Navigating to rnd_pass.html page
+[2026-02-03 17:42:47] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:42:48] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:42:48] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 17:42:48] [INFO] [PY] api - get_first_names
+[2026-02-03 17:42:48] [INFO] [JS] Loading last names from API...
+[2026-02-03 17:42:48] [INFO] [JS] First names loaded successfully.
+[2026-02-03 17:42:48] [INFO] [PY] api - get_last_names
+[2026-02-03 17:42:48] [ERROR] [JS] Failed to load last names.
+[2026-02-03 17:42:59] [INFO] [JS] Navigating to index.html page
+[2026-02-03 17:42:59] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:42:59] [INFO] [PY] end
+[2026-02-03 17:43:13] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:43:15] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:43:18] [INFO] [JS] Navigating to rnd_num.html page
+[2026-02-03 17:43:19] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:43:20] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:43:20] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 17:43:20] [INFO] [PY] api - get_first_names
+[2026-02-03 17:43:20] [INFO] [JS] First names loaded successfully.
+[2026-02-03 17:43:20] [INFO] [JS] Loading last names from API...
+[2026-02-03 17:43:20] [INFO] [PY] api - get_last_names
+[2026-02-03 17:43:20] [ERROR] [JS] Failed to load last names.
+[2026-02-03 17:43:25] [INFO] [JS] Navigating to index.html page
+[2026-02-03 17:43:44] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:43:46] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:43:46] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 17:43:46] [INFO] [PY] api - get_first_names
+[2026-02-03 17:43:46] [INFO] [JS] First names loaded successfully.
+[2026-02-03 17:43:46] [INFO] [JS] Loading last names from API...
+[2026-02-03 17:43:46] [INFO] [PY] api - get_last_names
+[2026-02-03 17:43:46] [ERROR] [JS] Failed to load last names.
+[2026-02-03 17:43:48] [INFO] [JS] Navigating to index.html page
+[2026-02-03 17:43:51] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:43:51] [INFO] [PY] end
+[2026-02-03 17:44:16] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:44:17] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:44:18] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:44:18] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 17:44:18] [INFO] [PY] api - get_first_names
+[2026-02-03 17:44:18] [INFO] [JS] First names loaded successfully.
+[2026-02-03 17:44:18] [INFO] [JS] Loading last names from API...
+[2026-02-03 17:44:18] [INFO] [PY] api - get_last_names
+[2026-02-03 17:44:18] [ERROR] [JS] Failed to load last names.
+[2026-02-03 17:44:22] [INFO] [JS] Navigating to index.html page
+[2026-02-03 17:44:23] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:44:24] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:44:24] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 17:44:24] [INFO] [PY] api - get_first_names
+[2026-02-03 17:44:24] [INFO] [JS] First names loaded successfully.
+[2026-02-03 17:44:24] [INFO] [JS] Loading last names from API...
+[2026-02-03 17:44:24] [INFO] [PY] api - get_last_names
+[2026-02-03 17:44:24] [ERROR] [JS] Failed to load last names.
+[2026-02-03 17:44:26] [INFO] [JS] Navigating to index.html page
+[2026-02-03 17:44:52] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:44:53] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:44:53] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 17:44:53] [INFO] [PY] api - get_first_names
+[2026-02-03 17:44:53] [INFO] [JS] First names loaded successfully.
+[2026-02-03 17:44:53] [INFO] [JS] Loading last names from API...
+[2026-02-03 17:44:53] [INFO] [PY] api - get_last_names
+[2026-02-03 17:44:53] [ERROR] [JS] Failed to load last names.
+[2026-02-03 17:44:54] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:44:54] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:44:54] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 17:44:54] [INFO] [PY] api - get_first_names
+[2026-02-03 17:44:54] [INFO] [JS] First names loaded successfully.
+[2026-02-03 17:44:54] [INFO] [JS] Loading last names from API...
+[2026-02-03 17:44:54] [INFO] [PY] api - get_last_names
+[2026-02-03 17:44:54] [ERROR] [JS] Failed to load last names.
+[2026-02-03 17:44:56] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:44:57] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:44:57] [INFO] [PY] end
+[2026-02-03 17:45:47] [INFO] [PY] 'window' is starting...!
+[2026-02-03 17:45:49] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 17:45:50] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 17:45:50] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 17:45:50] [INFO] [PY] api - get_first_names
+[2026-02-03 17:45:50] [INFO] [JS] First names loaded successfully.
+[2026-02-03 17:45:50] [INFO] [JS] Loading last names from API...
+[2026-02-03 17:45:50] [INFO] [PY] api - get_last_names
+[2026-02-03 17:45:50] [INFO] [JS] Last names loaded successfully.
+[2026-02-03 17:45:51] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:45:51] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 17:45:52] [INFO] [JS] Navigating to index.html page
+[2026-02-03 17:45:53] [INFO] [JS] Exit Button clicked!
+[2026-02-03 17:45:53] [INFO] [PY] api - exit
+[2026-02-03 17:45:53] [INFO] [PY] 'window' can be closed!
+[2026-02-03 17:45:53] [INFO] [PY] 'window' is closed!
+[2026-02-03 17:45:53] [INFO] [PY] end
+[2026-02-03 19:00:33] [INFO] [PY] 'window' is starting...!
+[2026-02-03 19:00:34] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 19:00:38] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:00:38] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:00:38] [INFO] [PY] api - get_first_names
+[2026-02-03 19:00:38] [INFO] [JS] First names loaded successfully.
+[2026-02-03 19:00:38] [INFO] [JS] Loading last names from API...
+[2026-02-03 19:00:38] [INFO] [PY] api - get_last_names
+[2026-02-03 19:00:38] [INFO] [JS] Last names loaded successfully.
+[2026-02-03 19:00:39] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:00:40] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:00:41] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:00:42] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:00:43] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:00:44] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:00:45] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:00:46] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:00:47] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:00:47] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:00:48] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:00:49] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:00:51] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:00:53] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:00:54] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:00:55] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:00:57] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:00:57] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:00:58] [INFO] [JS] Navigating to index.html page
+[2026-02-03 19:00:59] [INFO] [PY] 'window' is closed!
+[2026-02-03 19:00:59] [INFO] [PY] end
+[2026-02-03 19:02:01] [INFO] [PY] 'window' is starting...!
+[2026-02-03 19:02:03] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 19:02:04] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:02:04] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:02:04] [INFO] [PY] api - get_first_names
+[2026-02-03 19:02:04] [INFO] [JS] First names loaded successfully.
+[2026-02-03 19:02:04] [INFO] [JS] Loading last names from API...
+[2026-02-03 19:02:04] [INFO] [PY] api - get_last_names
+[2026-02-03 19:02:04] [INFO] [JS] Last names loaded successfully.
+[2026-02-03 19:02:04] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:02:07] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:02:09] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:02:09] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:02:10] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:02:11] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:02:11] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:02:11] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:02:12] [INFO] [JS] Navigating to index.html page
+[2026-02-03 19:02:14] [INFO] [PY] 'window' is closed!
+[2026-02-03 19:02:14] [INFO] [PY] end
+[2026-02-03 19:04:11] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-03 19:04:12] [INFO] [PY] 626 First names found
+[2026-02-03 19:04:12] [INFO] [PY] Fetching last names...
+[2026-02-03 19:04:12] [INFO] [PY] ✅ 306 Last names found
+[2026-02-03 19:04:12] [INFO] [PY] ✅ names.json created successfully
+[2026-02-03 19:04:23] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-03 19:04:24] [INFO] [PY] 630 First names found
+[2026-02-03 19:04:24] [INFO] [PY] Fetching last names...
+[2026-02-03 19:04:24] [INFO] [PY] 306 Last names found
+[2026-02-03 19:04:24] [INFO] [PY] names.json created successfully
+[2026-02-03 19:07:20] [INFO] [PY] 'window' is starting...!
+[2026-02-03 19:07:23] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 19:07:24] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:07:24] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:07:24] [INFO] [PY] api - get_first_names
+[2026-02-03 19:07:31] [INFO] [PY] 'window' is closed!
+[2026-02-03 19:07:31] [INFO] [PY] end
+[2026-02-03 19:11:53] [INFO] [PY] 'window' is starting...!
+[2026-02-03 19:11:56] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 19:11:58] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:11:58] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:11:58] [INFO] [PY] api - get_first_names
+[2026-02-03 19:11:58] [INFO] [PY] names.json not found or invalid, creating it …
+[2026-02-03 19:11:58] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-03 19:11:59] [INFO] [PY] 632 First names found
+[2026-02-03 19:11:59] [INFO] [PY] Fetching last names...
+[2026-02-03 19:11:59] [INFO] [PY] 305 Last names found
+[2026-02-03 19:11:59] [INFO] [PY] names.json created successfully
+[2026-02-03 19:11:59] [INFO] [JS] First names loaded successfully.
+[2026-02-03 19:11:59] [INFO] [JS] Loading last names from API...
+[2026-02-03 19:11:59] [INFO] [PY] api - get_last_names
+[2026-02-03 19:11:59] [INFO] [JS] Last names loaded successfully.
+[2026-02-03 19:12:02] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:12:02] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:12:04] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:12:04] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:12:06] [INFO] [PY] 'window' is closed!
+[2026-02-03 19:12:06] [INFO] [PY] end
+[2026-02-03 19:12:15] [INFO] [PY] 'window' is starting...!
+[2026-02-03 19:12:16] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 19:12:17] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:12:17] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:12:17] [INFO] [PY] api - get_first_names
+[2026-02-03 19:12:17] [INFO] [PY] names.json not found or invalid, creating it …
+[2026-02-03 19:12:17] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-03 19:12:18] [INFO] [PY] 633 First names found
+[2026-02-03 19:12:18] [INFO] [PY] Fetching last names...
+[2026-02-03 19:12:18] [INFO] [PY] 306 Last names found
+[2026-02-03 19:12:18] [INFO] [PY] names.json created successfully
+[2026-02-03 19:12:18] [INFO] [JS] First names loaded successfully.
+[2026-02-03 19:12:18] [INFO] [JS] Loading last names from API...
+[2026-02-03 19:12:18] [INFO] [PY] api - get_last_names
+[2026-02-03 19:12:18] [INFO] [JS] Last names loaded successfully.
+[2026-02-03 19:12:31] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:12:32] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:12:35] [INFO] [PY] 'window' is closed!
+[2026-02-03 19:12:35] [INFO] [PY] end
+[2026-02-03 19:12:59] [INFO] [PY] 'window' is starting...!
+[2026-02-03 19:13:00] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 19:13:01] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:13:01] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:13:01] [INFO] [PY] api - get_first_names
+[2026-02-03 19:13:01] [INFO] [JS] First names loaded successfully.
+[2026-02-03 19:13:01] [INFO] [JS] Loading last names from API...
+[2026-02-03 19:13:01] [INFO] [PY] api - get_last_names
+[2026-02-03 19:13:01] [INFO] [JS] Last names loaded successfully.
+[2026-02-03 19:13:03] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:13:03] [INFO] [JS] Generated Name: Hannah Ramos
+[2026-02-03 19:13:05] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:13:05] [INFO] [JS] Generated Name: Ron Williams
+[2026-02-03 19:13:06] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:13:06] [INFO] [JS] Generated Name: Wanda Simpson
+[2026-02-03 19:13:08] [INFO] [PY] 'window' is closed!
+[2026-02-03 19:13:08] [INFO] [PY] end
+[2026-02-03 19:13:29] [INFO] [PY] 'window' is starting...!
+[2026-02-03 19:13:33] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 19:13:34] [INFO] [JS] Navigating to rnd_num.html page
+[2026-02-03 19:13:35] [INFO] [JS] Generate Random Number Button clicked!
+[2026-02-03 19:13:35] [INFO] [JS] Generated Random Number: 53
+[2026-02-03 19:13:36] [INFO] [JS] Generate Random Number Button clicked!
+[2026-02-03 19:13:36] [INFO] [JS] Generated Random Number: 67
+[2026-02-03 19:13:36] [INFO] [JS] Generate Random Number Button clicked!
+[2026-02-03 19:13:36] [INFO] [JS] Generated Random Number: 64
+[2026-02-03 19:13:38] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 19:13:39] [INFO] [JS] Navigating to rnd_pass.html page
+[2026-02-03 19:13:40] [INFO] [JS] Generate Password Button clicked!
+[2026-02-03 19:13:40] [INFO] [JS] Generated Password: sb0sifJ5yFlquKqx
+[2026-02-03 19:13:41] [INFO] [JS] Generate Password Button clicked!
+[2026-02-03 19:13:41] [INFO] [JS] Generated Password: UBuilJFBDBBl2O2W
+[2026-02-03 19:13:42] [INFO] [JS] Generate Password Button clicked!
+[2026-02-03 19:13:42] [INFO] [JS] Generated Password: azw5z7z4gt8ZUPfd
+[2026-02-03 19:13:43] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 19:13:43] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:13:43] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:13:43] [INFO] [PY] api - get_first_names
+[2026-02-03 19:13:43] [INFO] [JS] First names loaded successfully.
+[2026-02-03 19:13:43] [INFO] [JS] Loading last names from API...
+[2026-02-03 19:13:43] [INFO] [PY] api - get_last_names
+[2026-02-03 19:13:43] [INFO] [JS] Last names loaded successfully.
+[2026-02-03 19:13:44] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:13:44] [INFO] [JS] Generated Name: Jeffery Johnston
+[2026-02-03 19:13:45] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:13:45] [INFO] [JS] Generated Name: Kathy Armstrong
+[2026-02-03 19:13:45] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:13:45] [INFO] [JS] Generated Name: Darryl Hoffman
+[2026-02-03 19:13:46] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:13:46] [INFO] [JS] Generated Name: Kristen Jordan
+[2026-02-03 19:13:47] [INFO] [JS] Navigating to index.html page
+[2026-02-03 19:13:50] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 19:13:51] [INFO] [JS] Navigating to rnd_pass.html page
+[2026-02-03 19:13:52] [INFO] [JS] Generate Password Button clicked!
+[2026-02-03 19:13:52] [INFO] [JS] Generated Password: ZL42eEjGXwlU53UP
+[2026-02-03 19:13:53] [INFO] [JS] Generate Password Button clicked!
+[2026-02-03 19:13:53] [INFO] [JS] Generated Password: 7TTLT7AW2IUGpYcN
+[2026-02-03 19:13:53] [INFO] [JS] Generate Password Button clicked!
+[2026-02-03 19:13:53] [INFO] [JS] Generated Password: kXMR1LCz0dZVjEEj
+[2026-02-03 19:13:54] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 19:13:55] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:13:55] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:13:55] [INFO] [PY] api - get_first_names
+[2026-02-03 19:13:55] [INFO] [JS] First names loaded successfully.
+[2026-02-03 19:13:55] [INFO] [JS] Loading last names from API...
+[2026-02-03 19:13:55] [INFO] [PY] api - get_last_names
+[2026-02-03 19:13:55] [INFO] [JS] Last names loaded successfully.
+[2026-02-03 19:13:55] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:13:55] [INFO] [JS] Generated Name: Gail Pena
+[2026-02-03 19:13:56] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:13:56] [INFO] [JS] Generated Name: Laurie Porter
+[2026-02-03 19:13:57] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:13:57] [INFO] [JS] Generated Name: Delores Perry
+[2026-02-03 19:14:06] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:14:06] [INFO] [JS] Generated Name: Micheal Hughes
+[2026-02-03 19:14:06] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:14:06] [INFO] [JS] Generated Name: Claude Taylor
+[2026-02-03 19:14:09] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:14:09] [INFO] [JS] Generated Name: Anthony Scott
+[2026-02-03 19:14:25] [INFO] [JS] Navigating to index.html page
+[2026-02-03 19:14:27] [INFO] [JS] Exit Button clicked!
+[2026-02-03 19:14:27] [INFO] [PY] api - exit
+[2026-02-03 19:14:27] [INFO] [PY] 'window' can be closed!
+[2026-02-03 19:14:27] [INFO] [PY] 'window' is closed!
+[2026-02-03 19:14:27] [INFO] [PY] end

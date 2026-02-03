@@ -4,28 +4,23 @@
     <meta charset="UTF-8">
     <title>Multitool - Settings</title>
     <link rel="stylesheet" href="src/style/style.css">
+    <link rel="stylesheet" href="src/style/layout.css">
     <link rel="stylesheet" href="src/style/nav.css">
+    <link rel="stylesheet" href="src/style/form.css">
     <link rel="stylesheet" href="src/style/settings.css">
 </head>
 <body>
-    <h1>Settings</h1>
+    <div class="headline"><h1>Settings</h1></div>
     <!-- Back-Button -->
-    <div class="top_left_container" id="back">
+    <div class="top_left_container" id="back" onclick="GoTo('index')">
         <img src="src/img/arrow_back.png" alt="Back">
     </div>
-    <div class="options-menu">
-        <form id="settingsForm">
+    <div>
+        <form id="settingsForm" class="box">
             <!-- Volume -->
             <label>
-                Lautstärke:
+                Volume:
                 <input type="range" id="volume" min="0" max="100" value="50">
-            </label>
-
-            <!-- Animationen -->
-            <label class="custom-checkbox">
-                Animationen
-                <input type="checkbox" id="animations" checked>
-                <span></span>
             </label>
 
             <!-- Dark/Light Mode -->
@@ -39,7 +34,7 @@
 
             <!-- Language -->
             <label class="language-label">
-                Sprache:
+                Language:
                 <select id="language">
                     <option value="de">Deutsch</option>
                     <option value="en">English</option>
@@ -47,12 +42,11 @@
                 </select>
             </label>
 
-            <button type="button" id="saveBtn">Speichern</button>
+            <div class="saveBtn"><button type="button" id="saveBtn">Speichern</button></div>
         </form>
     </div>
 
     <script src="src/script/app.js"></script>
     <script src="src/script/settings.js"></script>
-    <script src="src/script/back_button.js"></script>
 </body>
 </html>

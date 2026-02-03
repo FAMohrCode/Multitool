@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Name</title>
+    <link rel="stylesheet" href="src/style/style.css">
+    <link rel="stylesheet" href="src/style/layout.css">
+    <link rel="stylesheet" href="src/style/nav.css">
+    <link rel="stylesheet" href="src/style/form.css">
+</head>
+<body>
+    <div class="headline"><h1>Random Name</h1></div>
+    <!-- Back-Button -->
+    <div class="top_left_container" id="back" onclick="GoTo('index')">
+        <img src="src/img/arrow_back.png" alt="Back">
+    </div>
+    <div class="box">
+        <button id="generateBtn">Generate</button>
+        <div id="resultContainer" style="margin-top: 20px; font-size: 1.2em;">
+            Result: <span id="result">-</span>
+        </div>
+    </div>
+
+    <script src="src/script/app.js"></script>
+    <script src="src/script/rnd_name.js"></script>
+</body>
+</html>

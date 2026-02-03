@@ -46,3 +46,7 @@ def py_log(msg):
 def js_log(msg):
         print(f"{color.GREY}[{color.YELLOW}JS{color.GREY} - Log]: {color.ORANGE}{msg}{color.RESET}")
         APP_LOGGER.log(msg, "JS")
+
+def js_error(msg):
+        print(f"{color.GREY}[{color.YELLOW}JS{color.GREY} - Error]: {color.RED}{msg}{color.RESET}")
+        APP_LOGGER.error(msg, "JS")

@@ -1,0 +1,8 @@
+:root {
+    --bg-surface: #f9f9f9;
+    --text-primary: #333;
+    --accent: #4caf50;
+    --accent-strong: #45a049;
+    --muted: #ccc;
+    --shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}

@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <title>Multitool</title>
     <link rel="stylesheet" href="src/style/style.css">
+    <link rel="stylesheet" href="src/style/layout.css">
     <link rel="stylesheet" href="src/style/nav.css">
 </head>
 <body>
@@ -12,16 +13,18 @@
         <img src="src/img/exit.png" alt="Exit">
     </div>
     <!-- Settings-Button -->
-    <div class="top_right_container" id="settings">
+    <div class="top_right_container" id="settings" onclick="GoTo('settings')">
         <img src="src/img/settings.png"/>
     </div>
     <!-- Main Content -->
-    <h1>Multitool</h1>
-    <button id="random" class="indev-button">Random Generators</button>
-    <button id="creativtools" class="indev-button">Creativ Tools</button>
-    <button id="organization" class="indev-button">Organization</button>
-    <button id="technology" class="indev-button">Technology</button>
-    <button id="games" class="indev-button">Games</button>
+    <div class="headline"><h1>Multitool</h1></div>
+    <div class="box">
+        <button id="random" onclick="GoTo('random_gen')">Random Generators</button>
+        <button id="creativtools" class="indev-button" onclick="GoTo('creativ_tools')">Creativ Tools</button>
+        <button id="organization" class="indev-button" onclick="GoTo('organization')">Organization</button>
+        <button id="technology" class="indev-button" onclick="GoTo('technology')">Technology</button>
+        <button id="games" class="indev-button" onclick="GoTo('games')">Games</button>
+    </div>
 
     <script src="src/script/app.js"></script>
     <script src="src/script/main.js"></script>
