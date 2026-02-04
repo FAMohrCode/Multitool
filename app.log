@@ -1413,3 +1413,1359 @@
 [2026-02-03 19:14:27] [INFO] [PY] 'window' can be closed!
 [2026-02-03 19:14:27] [INFO] [PY] 'window' is closed!
 [2026-02-03 19:14:27] [INFO] [PY] end
+[2026-02-03 19:37:29] [INFO] [PY] 'window' is starting...!
+[2026-02-03 19:37:32] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 19:37:35] [INFO] [JS] Navigating to rnd_color.html page
+[2026-02-03 19:37:38] [INFO] [PY] 'window' is closed!
+[2026-02-03 19:37:38] [INFO] [PY] end
+[2026-02-03 19:38:41] [INFO] [PY] 'window' is starting...!
+[2026-02-03 19:38:43] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-03 19:38:43] [INFO] [JS] Navigating to rnd_num.html page
+[2026-02-03 19:38:44] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 19:38:48] [INFO] [PY] 'window' is closed!
+[2026-02-03 19:38:48] [INFO] [PY] end
+[2026-02-03 19:38:56] [INFO] [PY] 'window' is starting...!
+[2026-02-03 19:38:57] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-03 19:38:58] [INFO] [JS] Navigating to rnd_num.html page
+[2026-02-03 19:38:59] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-03 19:39:00] [INFO] [JS] Navigating to rnd_pass.html page
+[2026-02-03 19:39:01] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-03 19:39:01] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:39:01] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:39:01] [INFO] [PY] api - get_first_names
+[2026-02-03 19:39:01] [INFO] [JS] First names loaded successfully.
+[2026-02-03 19:39:01] [INFO] [JS] Loading last names from API...
+[2026-02-03 19:39:01] [INFO] [PY] api - get_last_names
+[2026-02-03 19:39:01] [INFO] [JS] Last names loaded successfully.
+[2026-02-03 19:39:02] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-03 19:39:03] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:39:03] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:39:03] [INFO] [PY] api - get_first_names
+[2026-02-03 19:39:03] [INFO] [JS] First names loaded successfully.
+[2026-02-03 19:39:03] [INFO] [JS] Loading last names from API...
+[2026-02-03 19:39:03] [INFO] [PY] api - get_last_names
+[2026-02-03 19:39:03] [INFO] [JS] Last names loaded successfully.
+[2026-02-03 19:39:04] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:39:04] [INFO] [JS] Generated Name: Joan West
+[2026-02-03 19:39:04] [INFO] [JS] Generated Name: Kaylee Smith
+[2026-02-03 19:39:04] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:39:05] [INFO] [PY] 'window' is closed!
+[2026-02-03 19:39:05] [INFO] [PY] end
+[2026-02-03 19:43:12] [INFO] [PY] 'window' is starting...!
+[2026-02-03 19:43:15] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-03 19:43:19] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:43:19] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:43:19] [INFO] [PY] api - get_first_names
+[2026-02-03 19:43:19] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-03 19:43:20] [INFO] [PY] 636 First names found
+[2026-02-03 19:43:20] [INFO] [PY] Fetching last names...
+[2026-02-03 19:43:20] [INFO] [PY] 306 Last names found
+[2026-02-03 19:43:20] [INFO] [PY] names.json created successfully
+[2026-02-03 19:43:20] [INFO] [JS] First names loaded successfully.
+[2026-02-03 19:43:20] [INFO] [JS] Loading last names from API...
+[2026-02-03 19:43:20] [INFO] [PY] api - get_last_names
+[2026-02-03 19:43:20] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-03 19:43:20] [INFO] [PY] 632 First names found
+[2026-02-03 19:43:20] [INFO] [PY] Fetching last names...
+[2026-02-03 19:43:20] [INFO] [PY] 306 Last names found
+[2026-02-03 19:43:20] [INFO] [PY] names.json created successfully
+[2026-02-03 19:43:20] [INFO] [JS] Last names loaded successfully.
+[2026-02-03 19:43:25] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:43:25] [INFO] [JS] Generated Name: Erin Beck
+[2026-02-03 19:43:26] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:43:26] [INFO] [JS] Generated Name: Jar Bennett
+[2026-02-03 19:43:27] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:43:27] [INFO] [JS] Generated Name: Glenda Burke
+[2026-02-03 19:43:27] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:43:27] [INFO] [JS] Generated Name: Miguel Ryan
+[2026-02-03 19:43:28] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:43:28] [INFO] [JS] Generated Name: Isobel Williams
+[2026-02-03 19:43:28] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:43:28] [INFO] [JS] Generated Name: Beatrice Harris
+[2026-02-03 19:43:29] [INFO] [PY] 'window' is closed!
+[2026-02-03 19:43:29] [INFO] [PY] end
+[2026-02-03 19:43:40] [INFO] [PY] 'window' is starting...!
+[2026-02-03 19:43:43] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-03 19:43:44] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:43:44] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:43:44] [INFO] [PY] api - get_first_names
+[2026-02-03 19:43:44] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-03 19:43:45] [INFO] [PY] 1000 First names found
+[2026-02-03 19:43:45] [INFO] [PY] Fetching last names...
+[2026-02-03 19:43:45] [INFO] [PY] 1000 Last names found
+[2026-02-03 19:43:45] [INFO] [PY] names.json created successfully
+[2026-02-03 19:43:45] [INFO] [JS] First names loaded successfully.
+[2026-02-03 19:43:45] [INFO] [PY] api - get_last_names
+[2026-02-03 19:43:45] [INFO] [JS] Loading last names from API...
+[2026-02-03 19:43:45] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-03 19:43:46] [INFO] [PY] 1000 First names found
+[2026-02-03 19:43:46] [INFO] [PY] Fetching last names...
+[2026-02-03 19:43:46] [INFO] [PY] 1000 Last names found
+[2026-02-03 19:43:46] [INFO] [PY] names.json created successfully
+[2026-02-03 19:43:46] [INFO] [JS] Last names loaded successfully.
+[2026-02-03 19:43:48] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:43:48] [INFO] [JS] Generated Name: Jeanette Michl
+[2026-02-03 19:43:51] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:43:51] [INFO] [JS] Generated Name: Noel Pick
+[2026-02-03 19:43:52] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:43:52] [INFO] [JS] Generated Name: Kai Nestler
+[2026-02-03 19:43:53] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:43:53] [INFO] [JS] Generated Name: Arthur Eckert
+[2026-02-03 19:43:53] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:43:53] [INFO] [JS] Generated Name: Agathe Bräuer
+[2026-02-03 19:43:54] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:43:54] [INFO] [JS] Generated Name: Bekir Frieß
+[2026-02-03 19:43:55] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:43:55] [INFO] [JS] Generated Name: Dagobert Pflug
+[2026-02-03 19:43:56] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:43:56] [INFO] [JS] Generated Name: Maximilian George
+[2026-02-03 19:43:56] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:43:56] [INFO] [JS] Generated Name: Kai Kerber
+[2026-02-03 19:43:57] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:43:57] [INFO] [JS] Generated Name: Nicole Pickel
+[2026-02-03 19:43:57] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:43:57] [INFO] [JS] Generated Name: Mika Lüth
+[2026-02-03 19:43:58] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:43:58] [INFO] [JS] Generated Name: Chantal Breier
+[2026-02-03 19:43:59] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:43:59] [INFO] [JS] Generated Name: Noah Kümmel
+[2026-02-03 19:44:00] [INFO] [PY] 'window' is closed!
+[2026-02-03 19:44:00] [INFO] [PY] end
+[2026-02-03 19:45:33] [INFO] [PY] 'window' is starting...!
+[2026-02-03 19:45:36] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-03 19:45:39] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:45:39] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:45:39] [INFO] [PY] api - get_first_names
+[2026-02-03 19:45:39] [INFO] [PY] First and Last Names Fetcher started: us
+[2026-02-03 19:45:40] [INFO] [PY] 626 First names found
+[2026-02-03 19:45:40] [INFO] [PY] Fetching last names...
+[2026-02-03 19:45:40] [INFO] [PY] 305 Last names found
+[2026-02-03 19:45:40] [INFO] [PY] names.json created successfully
+[2026-02-03 19:45:40] [INFO] [JS] First names loaded successfully.
+[2026-02-03 19:45:40] [INFO] [JS] Loading last names from API...
+[2026-02-03 19:45:40] [INFO] [PY] api - get_last_names
+[2026-02-03 19:45:40] [INFO] [PY] First and Last Names Fetcher started: us
+[2026-02-03 19:45:41] [INFO] [PY] 626 First names found
+[2026-02-03 19:45:41] [INFO] [PY] Fetching last names...
+[2026-02-03 19:45:41] [INFO] [PY] 306 Last names found
+[2026-02-03 19:45:41] [INFO] [PY] names.json created successfully
+[2026-02-03 19:45:41] [INFO] [JS] Last names loaded successfully.
+[2026-02-03 19:45:43] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:45:43] [INFO] [JS] Generated Name: Jeffery Hayes
+[2026-02-03 19:45:44] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:45:44] [INFO] [JS] Generated Name: Wallace Gibson
+[2026-02-03 19:45:44] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:45:44] [INFO] [JS] Generated Name: Willie Moore
+[2026-02-03 19:45:47] [INFO] [PY] 'window' is closed!
+[2026-02-03 19:45:47] [INFO] [PY] end
+[2026-02-03 19:45:57] [INFO] [PY] 'window' is starting...!
+[2026-02-03 19:45:58] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-03 19:46:00] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:46:00] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:46:00] [INFO] [PY] api - get_first_names
+[2026-02-03 19:46:00] [INFO] [PY] First and Last Names Fetcher started: de
+[2026-02-03 19:46:00] [INFO] [PY] 1000 First names found
+[2026-02-03 19:46:00] [INFO] [PY] Fetching last names...
+[2026-02-03 19:46:00] [INFO] [PY] 1000 Last names found
+[2026-02-03 19:46:00] [INFO] [PY] names.json created successfully
+[2026-02-03 19:46:00] [INFO] [JS] First names loaded successfully.
+[2026-02-03 19:46:00] [INFO] [JS] Loading last names from API...
+[2026-02-03 19:46:00] [INFO] [PY] api - get_last_names
+[2026-02-03 19:46:00] [INFO] [PY] First and Last Names Fetcher started: de
+[2026-02-03 19:46:01] [INFO] [PY] 1000 First names found
+[2026-02-03 19:46:01] [INFO] [PY] Fetching last names...
+[2026-02-03 19:46:01] [INFO] [PY] 1000 Last names found
+[2026-02-03 19:46:01] [INFO] [PY] names.json created successfully
+[2026-02-03 19:46:01] [INFO] [JS] Last names loaded successfully.
+[2026-02-03 19:46:04] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:46:04] [INFO] [JS] Generated Name: Carmela Dierkes
+[2026-02-03 19:46:05] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:46:05] [INFO] [JS] Generated Name: Karl Heinz Döhler
+[2026-02-03 19:46:06] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:46:06] [INFO] [JS] Generated Name: Babette Böning
+[2026-02-03 19:46:06] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:46:06] [INFO] [JS] Generated Name: Lars George
+[2026-02-03 19:46:07] [INFO] [JS] Generated Name: Miguel Back
+[2026-02-03 19:46:07] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:46:08] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:46:08] [INFO] [JS] Generated Name: Elizabeth Gläser
+[2026-02-03 19:46:08] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:46:08] [INFO] [JS] Generated Name: Grete Moldenhauer
+[2026-02-03 19:46:09] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:46:09] [INFO] [JS] Generated Name: Elisabet Hummel
+[2026-02-03 19:46:10] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:46:10] [INFO] [JS] Generated Name: Hans Georg Gottwald
+[2026-02-03 19:46:16] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:46:16] [INFO] [JS] Generated Name: Christel Lautenschläger
+[2026-02-03 19:46:21] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:46:21] [INFO] [JS] Generated Name: Freddy Liebe
+[2026-02-03 19:46:24] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:46:24] [INFO] [JS] Generated Name: Anna-Marie Dittmar
+[2026-02-03 19:46:29] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:46:29] [INFO] [JS] Generated Name: Patrizia Dreyer
+[2026-02-03 19:46:34] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:46:34] [INFO] [JS] Generated Name: Eleni Kirst
+[2026-02-03 19:46:39] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:46:39] [INFO] [JS] Generated Name: Imke Klumpp
+[2026-02-03 19:46:45] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:46:45] [INFO] [JS] Generated Name: Helene Holland
+[2026-02-03 19:46:47] [INFO] [PY] 'window' is closed!
+[2026-02-03 19:46:47] [INFO] [PY] end
+[2026-02-03 19:47:23] [INFO] [PY] 'window' is starting...!
+[2026-02-03 19:47:27] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-03 19:47:30] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:47:30] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:47:30] [INFO] [PY] api - get_first_names
+[2026-02-03 19:47:30] [INFO] [PY] First and Last Names Fetcher started: de
+[2026-02-03 19:47:30] [INFO] [PY] 1000 First names found
+[2026-02-03 19:47:30] [INFO] [PY] Fetching last names...
+[2026-02-03 19:47:30] [INFO] [PY] 1000 Last names found
+[2026-02-03 19:47:30] [INFO] [PY] names.json created successfully
+[2026-02-03 19:47:30] [INFO] [JS] First names loaded successfully.
+[2026-02-03 19:47:30] [INFO] [PY] api - get_last_names
+[2026-02-03 19:47:30] [INFO] [JS] Loading last names from API...
+[2026-02-03 19:47:30] [INFO] [PY] First and Last Names Fetcher started: de
+[2026-02-03 19:47:31] [INFO] [PY] 1000 First names found
+[2026-02-03 19:47:31] [INFO] [PY] Fetching last names...
+[2026-02-03 19:47:31] [INFO] [PY] 1000 Last names found
+[2026-02-03 19:47:31] [INFO] [PY] names.json created successfully
+[2026-02-03 19:47:31] [INFO] [JS] Last names loaded successfully.
+[2026-02-03 19:47:31] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:47:31] [INFO] [JS] Generated Name: Dan Kapp
+[2026-02-03 19:47:47] [INFO] [PY] 'window' is closed!
+[2026-02-03 19:47:47] [INFO] [PY] end
+[2026-02-03 19:50:31] [INFO] [PY] 'window' is starting...!
+[2026-02-03 19:50:34] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-03 19:50:35] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:50:35] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:50:35] [INFO] [PY] api - get_first_names
+[2026-02-03 19:50:35] [INFO] [PY] First and Last Names Fetcher started: de
+[2026-02-03 19:50:36] [INFO] [PY] 1000 First names found
+[2026-02-03 19:50:36] [INFO] [PY] Fetching last names...
+[2026-02-03 19:50:36] [INFO] [PY] 1000 Last names found
+[2026-02-03 19:50:36] [INFO] [PY] names.json created successfully
+[2026-02-03 19:50:36] [INFO] [JS] First names loaded successfully.
+[2026-02-03 19:50:36] [INFO] [JS] Loading last names from API...
+[2026-02-03 19:50:36] [INFO] [PY] api - get_last_names
+[2026-02-03 19:50:36] [INFO] [JS] Last names loaded successfully.
+[2026-02-03 19:50:44] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:50:44] [INFO] [JS] Generated Name: Mikhail Mittelstädt
+[2026-02-03 19:50:45] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:50:45] [INFO] [JS] Generated Name: Betina Jungmann
+[2026-02-03 19:50:46] [INFO] [JS] Generated Name: Karl-Jürgen Heinicke
+[2026-02-03 19:50:46] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:50:48] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-03 19:50:48] [INFO] [JS] Navigating to index.html page
+[2026-02-03 19:50:49] [INFO] [JS] Exit Button clicked!
+[2026-02-03 19:50:49] [INFO] [PY] api - exit
+[2026-02-03 19:50:49] [INFO] [PY] 'window' can be closed!
+[2026-02-03 19:50:49] [INFO] [PY] 'window' is closed!
+[2026-02-03 19:50:49] [INFO] [PY] end
+[2026-02-03 19:51:12] [INFO] [PY] 'window' is starting...!
+[2026-02-03 19:51:15] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-03 19:51:16] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:51:16] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:51:16] [INFO] [PY] api - get_first_names
+[2026-02-03 19:51:16] [INFO] [PY] names.json not found or invalid, creating it …
+[2026-02-03 19:51:16] [ERROR] [JS] Failed to load first names.
+[2026-02-03 19:51:21] [INFO] [JS] Navigating to random_gen.html page
+[2026-02-03 19:51:28] [INFO] [PY] 'window' is closed!
+[2026-02-03 19:51:28] [INFO] [PY] end
+[2026-02-03 19:51:46] [INFO] [PY] 'window' is starting...!
+[2026-02-03 19:51:47] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-03 19:51:48] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:51:48] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:51:48] [INFO] [PY] api - get_first_names
+[2026-02-03 19:51:48] [INFO] [PY] names.json not found or invalid, creating it …
+[2026-02-03 19:51:48] [ERROR] [JS] Failed to load first names.
+[2026-02-03 19:51:49] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-03 19:51:50] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:51:50] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:51:50] [INFO] [PY] api - get_first_names
+[2026-02-03 19:51:50] [INFO] [PY] names.json not found or invalid, creating it …
+[2026-02-03 19:51:50] [ERROR] [JS] Failed to load first names.
+[2026-02-03 19:51:51] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-03 19:51:55] [INFO] [JS] Navigating to index.html page
+[2026-02-03 19:52:05] [INFO] [JS] Exit Button clicked!
+[2026-02-03 19:52:05] [INFO] [PY] api - exit
+[2026-02-03 19:52:05] [INFO] [PY] 'window' can be closed!
+[2026-02-03 19:52:05] [INFO] [PY] 'window' is closed!
+[2026-02-03 19:52:05] [INFO] [PY] end
+[2026-02-03 19:52:16] [INFO] [PY] 'window' is starting...!
+[2026-02-03 19:52:21] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-03 19:52:22] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:52:22] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:52:22] [INFO] [PY] api - get_first_names
+[2026-02-03 19:52:22] [INFO] [PY] First and Last Names Fetcher started: de
+[2026-02-03 19:52:23] [INFO] [PY] 1000 First names found
+[2026-02-03 19:52:23] [INFO] [PY] Fetching last names...
+[2026-02-03 19:52:23] [INFO] [PY] 1000 Last names found
+[2026-02-03 19:52:23] [INFO] [PY] names.json created successfully
+[2026-02-03 19:52:23] [INFO] [JS] First names loaded successfully.
+[2026-02-03 19:52:23] [INFO] [JS] Loading last names from API...
+[2026-02-03 19:52:23] [INFO] [PY] api - get_last_names
+[2026-02-03 19:52:23] [INFO] [JS] Last names loaded successfully.
+[2026-02-03 19:52:24] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:52:24] [INFO] [JS] Generated Name: Björn Kehrer
+[2026-02-03 19:52:25] [INFO] [JS] Generated Name: Ina Bethge
+[2026-02-03 19:52:25] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:52:27] [INFO] [PY] 'window' is closed!
+[2026-02-03 19:52:27] [INFO] [PY] end
+[2026-02-03 19:56:33] [INFO] [PY] 'window' is starting...!
+[2026-02-03 19:56:37] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-03 19:56:38] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-03 19:56:38] [INFO] [JS] Loading first and last names from API...
+[2026-02-03 19:56:38] [INFO] [PY] api - get_first_names
+[2026-02-03 19:56:38] [INFO] [PY] First and Last Names Fetcher started: {'defaultChecked': False, 'checked': False, 'disabled': False, 'formAction': 'http://127.0.0.1:16529/rnd_name.html', 'formNoValidate': False, 'height': 0, 'indeterminate': False, 'maxLength': -1, 'minLength': -1, 'multiple': False, 'readOnly': False, 'required': False, 'size': 20, 'type': 'text', 'width': 0, 'willValidate': True, 'selectionStart': 0, 'selectionEnd': 0, 'selectionDirection': 'forward', 'webkitdirectory': False, 'incremental': False, 'popoverTargetAction': 'toggle', 'webkitEntries': [], 'translate': True, 'hidden': False, 'inert': False, 'draggable': False, 'spellcheck': True, 'contentEditable': 'inherit', 'isContentEditable': False, 'offsetTop': 73, 'offsetLeft': 108, 'offsetWidth': 227, 'offsetHeight': 38, 'writingSuggestions': 'true', 'autofocus': False, 'tabIndex': 0, 'namespaceURI': 'http://www.w3.org/1999/xhtml', 'localName': 'input', 'tagName': 'INPUT', 'id': 'nats', 'outerHTML': '<input type="text" id="nats">', 'scrollTop': 0, 'scrollLeft': 0, 'scrollWidth': 227, 'scrollHeight': 38, 'clientTop': 0, 'clientLeft': 0, 'clientWidth': 227, 'clientHeight': 38, 'childElementCount': 0, 'currentCSSZoom': 1, 'nodeType': 1, 'nodeName': 'INPUT', 'baseURI': 'http://127.0.0.1:16529/rnd_name.html', 'isConnected': True, 'attributes': {'type': 'text', 'id': 'nats'}, 'childNodes': []}
+[2026-02-03 19:56:39] [INFO] [PY] 1000 First names found
+[2026-02-03 19:56:39] [INFO] [PY] Fetching last names...
+[2026-02-03 19:56:39] [INFO] [PY] 1000 Last names found
+[2026-02-03 19:56:39] [INFO] [PY] names.json created successfully
+[2026-02-03 19:56:39] [INFO] [JS] First names loaded successfully.
+[2026-02-03 19:56:39] [INFO] [JS] Loading last names from API...
+[2026-02-03 19:56:39] [INFO] [PY] api - get_last_names
+[2026-02-03 19:56:39] [INFO] [JS] Last names loaded successfully.
+[2026-02-03 19:56:42] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:56:42] [INFO] [JS] Generated Name: Nadeshda Martinez
+[2026-02-03 19:56:43] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:56:43] [INFO] [JS] Generated Name: Iker Mugeraya
+[2026-02-03 19:56:43] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:56:43] [INFO] [JS] Generated Name: Isaac Lefebvre
+[2026-02-03 19:56:44] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:56:44] [INFO] [JS] Generated Name: Babür Knudsen
+[2026-02-03 19:56:45] [INFO] [JS] Generated Name: Dragan Fjell
+[2026-02-03 19:56:45] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:56:48] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:56:48] [INFO] [JS] Generated Name: José Engel
+[2026-02-03 19:56:49] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:56:49] [INFO] [JS] Generated Name: Gostomisl Kini
+[2026-02-03 19:56:49] [INFO] [JS] Generate Name Button clicked!
+[2026-02-03 19:56:49] [INFO] [JS] Generated Name: Ahmed Iglesias
+[2026-02-03 19:56:51] [INFO] [PY] 'window' is closed!
+[2026-02-03 19:56:51] [INFO] [PY] end
+[2026-02-04 15:47:28] [INFO] [PY] 'window' is starting...!
+[2026-02-04 15:47:30] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 15:47:37] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 15:48:00] [INFO] [PY] 'window' is closed!
+[2026-02-04 15:48:00] [INFO] [PY] end
+[2026-02-04 15:48:37] [INFO] [PY] 'window' is starting...!
+[2026-02-04 15:48:40] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 15:48:42] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 15:48:42] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 15:48:43] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 15:48:43] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 15:48:45] [INFO] [JS] Navigating to creativ_tools.html page
+[2026-02-04 15:48:47] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 15:48:48] [INFO] [PY] 'window' is closed!
+[2026-02-04 15:48:48] [INFO] [PY] end
+[2026-02-04 15:49:12] [INFO] [PY] 'window' is starting...!
+[2026-02-04 15:49:14] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 15:49:15] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 15:49:15] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 15:49:16] [INFO] [PY] 'window' is closed!
+[2026-02-04 15:49:16] [INFO] [PY] end
+[2026-02-04 15:49:49] [INFO] [PY] 'window' is starting...!
+[2026-02-04 15:49:54] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 15:49:57] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-04 15:49:57] [INFO] [JS] Loading first and last names from API...
+[2026-02-04 15:49:57] [INFO] [PY] api - get_first_names
+[2026-02-04 15:49:57] [INFO] [PY] First and Last Names Fetcher started: {'defaultChecked': False, 'checked': False, 'disabled': False, 'formAction': 'http://127.0.0.1:39925/rnd_name.html', 'formNoValidate': False, 'height': 0, 'indeterminate': False, 'maxLength': -1, 'minLength': -1, 'multiple': False, 'readOnly': False, 'required': False, 'size': 20, 'type': 'text', 'width': 0, 'willValidate': True, 'selectionStart': 0, 'selectionEnd': 0, 'selectionDirection': 'forward', 'webkitdirectory': False, 'incremental': False, 'popoverTargetAction': 'toggle', 'webkitEntries': [], 'translate': True, 'hidden': False, 'inert': False, 'draggable': False, 'spellcheck': True, 'contentEditable': 'inherit', 'isContentEditable': False, 'offsetTop': 73, 'offsetLeft': 108, 'offsetWidth': 227, 'offsetHeight': 38, 'writingSuggestions': 'true', 'autofocus': False, 'tabIndex': 0, 'namespaceURI': 'http://www.w3.org/1999/xhtml', 'localName': 'input', 'tagName': 'INPUT', 'id': 'nats', 'outerHTML': '<input type="text" id="nats">', 'scrollTop': 0, 'scrollLeft': 0, 'scrollWidth': 227, 'scrollHeight': 38, 'clientTop': 0, 'clientLeft': 0, 'clientWidth': 227, 'clientHeight': 38, 'childElementCount': 0, 'currentCSSZoom': 1, 'nodeType': 1, 'nodeName': 'INPUT', 'baseURI': 'http://127.0.0.1:39925/rnd_name.html', 'isConnected': True, 'attributes': {'type': 'text', 'id': 'nats'}, 'childNodes': []}
+[2026-02-04 15:49:57] [INFO] [PY] 1000 First names found
+[2026-02-04 15:49:57] [INFO] [PY] Fetching last names...
+[2026-02-04 15:49:57] [INFO] [PY] 1000 Last names found
+[2026-02-04 15:49:57] [INFO] [PY] names.json created successfully
+[2026-02-04 15:49:57] [INFO] [JS] First names loaded successfully.
+[2026-02-04 15:49:57] [INFO] [JS] Loading last names from API...
+[2026-02-04 15:49:57] [INFO] [PY] api - get_last_names
+[2026-02-04 15:49:57] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 15:50:08] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 15:50:08] [INFO] [JS] Generated Name: Mya Cavalcanti
+[2026-02-04 15:50:09] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 15:50:09] [INFO] [JS] Generated Name: Ljubica Rodriquez
+[2026-02-04 15:50:13] [INFO] [PY] 'window' is closed!
+[2026-02-04 15:50:13] [INFO] [PY] end
+[2026-02-04 15:57:28] [INFO] [PY] 'window' is starting...!
+[2026-02-04 15:57:30] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 15:57:31] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-04 15:57:48] [INFO] [PY] 'window' is closed!
+[2026-02-04 15:57:48] [INFO] [PY] end
+[2026-02-04 15:58:19] [INFO] [PY] 'window' is starting...!
+[2026-02-04 15:58:21] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 15:58:22] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-04 15:58:22] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 15:58:22] [INFO] [PY] 630 First names found
+[2026-02-04 15:58:22] [INFO] [PY] Fetching last names...
+[2026-02-04 15:58:22] [INFO] [PY] 306 Last names found
+[2026-02-04 15:58:22] [INFO] [PY] names.json created successfully
+[2026-02-04 15:58:22] [INFO] [JS] Loading first names from API...
+[2026-02-04 15:58:22] [INFO] [PY] api - get_first_names
+[2026-02-04 15:58:22] [INFO] [JS] First names loaded successfully.
+[2026-02-04 15:58:22] [INFO] [JS] Loading last names from API...
+[2026-02-04 15:58:22] [INFO] [PY] api - get_last_names
+[2026-02-04 15:58:22] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 15:58:29] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 15:58:29] [INFO] [JS] Generated Name: Debra Beck
+[2026-02-04 15:58:35] [INFO] [JS] Generated Name: Cassandra Patterson
+[2026-02-04 15:58:35] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 15:58:36] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 15:58:36] [INFO] [JS] Generated Name: Gwendolyn Stone
+[2026-02-04 15:58:38] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 15:58:38] [INFO] [JS] Generated Name: Kay Matthews
+[2026-02-04 15:58:39] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 15:58:39] [INFO] [JS] Generated Name: Miriam Stanley
+[2026-02-04 15:58:39] [INFO] [JS] Generated Name: Theodore Fletcher
+[2026-02-04 15:58:39] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 15:58:40] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 15:58:40] [INFO] [JS] Generated Name: Rachel Ruiz
+[2026-02-04 15:58:42] [INFO] [PY] 'window' is closed!
+[2026-02-04 15:58:42] [INFO] [PY] end
+[2026-02-04 15:59:02] [INFO] [PY] 'window' is starting...!
+[2026-02-04 15:59:04] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 15:59:06] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-04 15:59:06] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 15:59:07] [INFO] [PY] 622 First names found
+[2026-02-04 15:59:07] [INFO] [PY] Fetching last names...
+[2026-02-04 15:59:07] [INFO] [PY] 306 Last names found
+[2026-02-04 15:59:07] [INFO] [PY] names.json created successfully
+[2026-02-04 15:59:07] [INFO] [JS] Loading first names from API...
+[2026-02-04 15:59:07] [INFO] [PY] api - get_first_names
+[2026-02-04 15:59:07] [INFO] [JS] First names loaded successfully.
+[2026-02-04 15:59:07] [INFO] [JS] Loading last names from API...
+[2026-02-04 15:59:07] [INFO] [PY] api - get_last_names
+[2026-02-04 15:59:07] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 15:59:10] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 15:59:10] [INFO] [JS] Generated Name: Wesley Myers
+[2026-02-04 15:59:12] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 15:59:12] [INFO] [JS] Generated Name: Terrance Hughes
+[2026-02-04 15:59:13] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 15:59:13] [INFO] [JS] Generated Name: Don Nelson
+[2026-02-04 15:59:16] [INFO] [PY] 'window' is closed!
+[2026-02-04 15:59:16] [INFO] [PY] end
+[2026-02-04 16:02:07] [INFO] [PY] 'window' is starting...!
+[2026-02-04 16:02:09] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 16:02:10] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-04 16:02:10] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:02:11] [INFO] [PY] 624 First names found
+[2026-02-04 16:02:11] [INFO] [PY] Fetching last names...
+[2026-02-04 16:02:11] [INFO] [PY] 306 Last names found
+[2026-02-04 16:02:11] [INFO] [PY] names.json created successfully
+[2026-02-04 16:02:11] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:02:11] [INFO] [PY] api - get_first_names
+[2026-02-04 16:02:11] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:02:11] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:02:11] [INFO] [PY] api - get_last_names
+[2026-02-04 16:02:11] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:02:13] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:02:13] [INFO] [JS] Generated Name: Eli Oliver
+[2026-02-04 16:02:13] [INFO] [JS] Input: [object HTMLInputElement]
+[2026-02-04 16:02:16] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:02:16] [INFO] [JS] Input: [object HTMLInputElement]
+[2026-02-04 16:02:16] [INFO] [JS] Generated Name: Teresa Freeman
+[2026-02-04 16:02:22] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:02:22] [INFO] [JS] Input: [object HTMLInputElement]
+[2026-02-04 16:02:22] [INFO] [JS] Generated Name: Wallace Bailey
+[2026-02-04 16:02:24] [INFO] [PY] 'window' is closed!
+[2026-02-04 16:02:24] [INFO] [PY] end
+[2026-02-04 16:03:01] [INFO] [PY] 'window' is starting...!
+[2026-02-04 16:03:03] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 16:03:04] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-04 16:03:04] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:03:05] [INFO] [PY] 633 First names found
+[2026-02-04 16:03:05] [INFO] [PY] Fetching last names...
+[2026-02-04 16:03:05] [INFO] [PY] 305 Last names found
+[2026-02-04 16:03:05] [INFO] [PY] names.json created successfully
+[2026-02-04 16:03:05] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:03:05] [INFO] [PY] api - get_first_names
+[2026-02-04 16:03:05] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:03:05] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:03:05] [INFO] [PY] api - get_last_names
+[2026-02-04 16:03:05] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:03:07] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:03:07] [INFO] [JS] Input: 
+[2026-02-04 16:03:07] [INFO] [JS] Generated Name: Leah Perry
+[2026-02-04 16:03:10] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:03:10] [INFO] [JS] Input: de
+[2026-02-04 16:03:10] [INFO] [JS] Generated Name: Shawn Rose
+[2026-02-04 16:03:23] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:03:23] [INFO] [JS] Input: z
+[2026-02-04 16:03:23] [INFO] [JS] Generated Name: Carolyn Terry
+[2026-02-04 16:03:26] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:03:26] [INFO] [JS] Input: zzz
+[2026-02-04 16:03:26] [INFO] [JS] Generated Name: Gregory Murphy
+[2026-02-04 16:03:28] [INFO] [PY] 'window' is closed!
+[2026-02-04 16:03:28] [INFO] [PY] end
+[2026-02-04 16:04:00] [INFO] [PY] 'window' is starting...!
+[2026-02-04 16:04:03] [INFO] [PY] 'window' is closed!
+[2026-02-04 16:04:03] [INFO] [PY] end
+[2026-02-04 16:04:42] [INFO] [PY] 'window' is starting...!
+[2026-02-04 16:04:44] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 16:04:46] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-04 16:04:46] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:04:47] [INFO] [PY] 622 First names found
+[2026-02-04 16:04:47] [INFO] [PY] Fetching last names...
+[2026-02-04 16:04:47] [INFO] [PY] 306 Last names found
+[2026-02-04 16:04:47] [INFO] [PY] names.json created successfully
+[2026-02-04 16:04:47] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:04:47] [INFO] [PY] api - get_first_names
+[2026-02-04 16:04:47] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:04:47] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:04:47] [INFO] [PY] api - get_last_names
+[2026-02-04 16:04:47] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:04:53] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:04:53] [INFO] [JS] Input: 
+[2026-02-04 16:04:53] [INFO] [JS] Generate new name list.
+[2026-02-04 16:04:53] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:04:53] [INFO] [PY] 1000 First names found
+[2026-02-04 16:04:53] [INFO] [PY] Fetching last names...
+[2026-02-04 16:04:53] [INFO] [PY] 1000 Last names found
+[2026-02-04 16:04:53] [INFO] [PY] names.json created successfully
+[2026-02-04 16:04:53] [INFO] [JS] Generated Name: Gwendolyn Gonzalez
+[2026-02-04 16:04:57] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:04:57] [INFO] [JS] Input: 
+[2026-02-04 16:04:57] [INFO] [JS] Generated Name: Ann Warren
+[2026-02-04 16:05:02] [INFO] [PY] 'window' is closed!
+[2026-02-04 16:05:02] [INFO] [PY] end
+[2026-02-04 16:05:20] [INFO] [PY] 'window' is starting...!
+[2026-02-04 16:05:21] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 16:05:22] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-04 16:05:22] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:05:23] [INFO] [PY] 627 First names found
+[2026-02-04 16:05:23] [INFO] [PY] Fetching last names...
+[2026-02-04 16:05:23] [INFO] [PY] 306 Last names found
+[2026-02-04 16:05:23] [INFO] [PY] names.json created successfully
+[2026-02-04 16:05:23] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:05:23] [INFO] [PY] api - get_first_names
+[2026-02-04 16:05:23] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:05:23] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:05:23] [INFO] [PY] api - get_last_names
+[2026-02-04 16:05:23] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:05:25] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:05:25] [INFO] [JS] Input: 
+[2026-02-04 16:05:25] [INFO] [JS] Generated Name: Daisy Reyes
+[2026-02-04 16:05:28] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:05:28] [INFO] [JS] Input: de
+[2026-02-04 16:05:28] [INFO] [JS] Generate new name list.
+[2026-02-04 16:05:28] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:05:29] [INFO] [PY] 1000 First names found
+[2026-02-04 16:05:29] [INFO] [PY] Fetching last names...
+[2026-02-04 16:05:29] [INFO] [PY] 1000 Last names found
+[2026-02-04 16:05:29] [INFO] [PY] names.json created successfully
+[2026-02-04 16:05:29] [INFO] [JS] Generated Name: Andy Byrd
+[2026-02-04 16:05:33] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:05:33] [INFO] [JS] Input: de
+[2026-02-04 16:05:33] [INFO] [JS] Generated Name: Nellie Howard
+[2026-02-04 16:05:34] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:05:34] [INFO] [JS] Generated Name: Mathew Wallace
+[2026-02-04 16:05:34] [INFO] [JS] Input: de
+[2026-02-04 16:05:35] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:05:35] [INFO] [JS] Generated Name: Enrique Morales
+[2026-02-04 16:05:35] [INFO] [JS] Input: de
+[2026-02-04 16:05:35] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:05:35] [INFO] [JS] Input: de
+[2026-02-04 16:05:35] [INFO] [JS] Generated Name: Manuel Black
+[2026-02-04 16:05:36] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:05:36] [INFO] [JS] Input: de
+[2026-02-04 16:05:36] [INFO] [JS] Generated Name: Regina Little
+[2026-02-04 16:05:37] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:05:37] [INFO] [JS] Input: de
+[2026-02-04 16:05:37] [INFO] [JS] Generated Name: Marcia Kelly
+[2026-02-04 16:05:37] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:05:37] [INFO] [JS] Input: de
+[2026-02-04 16:05:37] [INFO] [JS] Generated Name: Abigail Stevens
+[2026-02-04 16:05:45] [INFO] [PY] 'window' is closed!
+[2026-02-04 16:05:45] [INFO] [PY] end
+[2026-02-04 16:09:06] [INFO] [PY] 'window' is starting...!
+[2026-02-04 16:09:09] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 16:09:10] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-04 16:09:10] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:09:11] [INFO] [PY] 623 First names found
+[2026-02-04 16:09:11] [INFO] [PY] Fetching last names...
+[2026-02-04 16:09:11] [INFO] [PY] 306 Last names found
+[2026-02-04 16:09:11] [INFO] [PY] names.json created successfully
+[2026-02-04 16:09:11] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:09:11] [INFO] [PY] api - get_first_names
+[2026-02-04 16:09:11] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:09:11] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:09:11] [INFO] [PY] api - get_last_names
+[2026-02-04 16:09:11] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:09:13] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:09:13] [INFO] [JS] Input: 
+[2026-02-04 16:09:15] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:09:15] [INFO] [JS] Input: 
+[2026-02-04 16:09:17] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:09:17] [INFO] [JS] Input: 
+[2026-02-04 16:09:21] [INFO] [PY] 'window' is closed!
+[2026-02-04 16:09:21] [INFO] [PY] end
+[2026-02-04 16:09:44] [INFO] [PY] 'window' is starting...!
+[2026-02-04 16:09:46] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 16:09:47] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-04 16:09:47] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:09:48] [INFO] [PY] 632 First names found
+[2026-02-04 16:09:48] [INFO] [PY] Fetching last names...
+[2026-02-04 16:09:48] [INFO] [PY] 306 Last names found
+[2026-02-04 16:09:48] [INFO] [PY] names.json created successfully
+[2026-02-04 16:09:48] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:09:48] [INFO] [PY] api - get_first_names
+[2026-02-04 16:09:48] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:09:48] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:09:48] [INFO] [PY] api - get_last_names
+[2026-02-04 16:09:48] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:09:49] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:09:49] [INFO] [JS] Input: 
+[2026-02-04 16:09:51] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:09:51] [INFO] [JS] Input: 
+[2026-02-04 16:09:59] [INFO] [PY] 'window' is closed!
+[2026-02-04 16:09:59] [INFO] [PY] end
+[2026-02-04 16:11:06] [INFO] [PY] 'window' is starting...!
+[2026-02-04 16:11:07] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 16:11:09] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-04 16:11:09] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:11:09] [INFO] [PY] 630 First names found
+[2026-02-04 16:11:09] [INFO] [PY] Fetching last names...
+[2026-02-04 16:11:09] [INFO] [PY] 306 Last names found
+[2026-02-04 16:11:09] [INFO] [PY] names.json created successfully
+[2026-02-04 16:11:09] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:11:09] [INFO] [PY] api - get_first_names
+[2026-02-04 16:11:09] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:11:09] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:11:09] [INFO] [PY] api - get_last_names
+[2026-02-04 16:11:09] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:11:11] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:11] [INFO] [JS] Generated Name: Roy Alexander
+[2026-02-04 16:11:11] [INFO] [JS] Input: 
+[2026-02-04 16:11:13] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:13] [INFO] [JS] Input: 
+[2026-02-04 16:11:13] [INFO] [JS] Generated Name: Lisa Barrett
+[2026-02-04 16:11:15] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:15] [INFO] [JS] Input: de
+[2026-02-04 16:11:15] [INFO] [JS] Generating new name list...
+[2026-02-04 16:11:15] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:11:15] [INFO] [PY] 1000 First names found
+[2026-02-04 16:11:15] [INFO] [PY] Fetching last names...
+[2026-02-04 16:11:15] [INFO] [PY] 1000 Last names found
+[2026-02-04 16:11:15] [INFO] [PY] names.json created successfully
+[2026-02-04 16:11:15] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:11:15] [INFO] [PY] api - get_first_names
+[2026-02-04 16:11:15] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:11:15] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:11:15] [INFO] [PY] api - get_last_names
+[2026-02-04 16:11:15] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:11:15] [INFO] [JS] Generated Name: Caren Köstler
+[2026-02-04 16:11:18] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:18] [INFO] [JS] Input: de
+[2026-02-04 16:11:18] [INFO] [JS] Generated Name: Janos Greb
+[2026-02-04 16:11:18] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:18] [INFO] [JS] Input: de
+[2026-02-04 16:11:18] [INFO] [JS] Generated Name: Johann Doll
+[2026-02-04 16:11:19] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:19] [INFO] [JS] Input: de
+[2026-02-04 16:11:19] [INFO] [JS] Generated Name: Gertraude Jörg
+[2026-02-04 16:11:20] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:20] [INFO] [JS] Input: de
+[2026-02-04 16:11:20] [INFO] [JS] Generated Name: Laura Gast
+[2026-02-04 16:11:20] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:20] [INFO] [JS] Input: de
+[2026-02-04 16:11:20] [INFO] [JS] Generated Name: Michel Otte
+[2026-02-04 16:11:21] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:21] [INFO] [JS] Input: de
+[2026-02-04 16:11:21] [INFO] [JS] Generated Name: Kathy Kelm
+[2026-02-04 16:11:22] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:22] [INFO] [JS] Input: de
+[2026-02-04 16:11:22] [INFO] [JS] Generated Name: Jolanthe Burmeister
+[2026-02-04 16:11:23] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:23] [INFO] [JS] Input: de
+[2026-02-04 16:11:23] [INFO] [JS] Generated Name: Baldur Pecher
+[2026-02-04 16:11:24] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:24] [INFO] [JS] Input: de
+[2026-02-04 16:11:24] [INFO] [JS] Generated Name: Pierre Flick
+[2026-02-04 16:11:25] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:25] [INFO] [JS] Input: de
+[2026-02-04 16:11:25] [INFO] [JS] Generated Name: Alma Hedrich
+[2026-02-04 16:11:25] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:25] [INFO] [JS] Input: de
+[2026-02-04 16:11:25] [INFO] [JS] Generated Name: Alan Maier
+[2026-02-04 16:11:26] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:26] [INFO] [JS] Input: de
+[2026-02-04 16:11:26] [INFO] [JS] Generated Name: Jürgen Heinecke
+[2026-02-04 16:11:31] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:31] [INFO] [JS] Input: es
+[2026-02-04 16:11:31] [INFO] [JS] Generating new name list...
+[2026-02-04 16:11:31] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:11:32] [INFO] [PY] 198 First names found
+[2026-02-04 16:11:32] [INFO] [PY] Fetching last names...
+[2026-02-04 16:11:32] [INFO] [PY] 100 Last names found
+[2026-02-04 16:11:32] [INFO] [PY] names.json created successfully
+[2026-02-04 16:11:32] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:11:32] [INFO] [PY] api - get_first_names
+[2026-02-04 16:11:32] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:11:32] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:11:32] [INFO] [PY] api - get_last_names
+[2026-02-04 16:11:32] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:11:32] [INFO] [JS] Generated Name: Rosa Guerrero
+[2026-02-04 16:11:35] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:35] [INFO] [JS] Input: es
+[2026-02-04 16:11:35] [INFO] [JS] Generated Name: Clara Montero
+[2026-02-04 16:11:35] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:35] [INFO] [JS] Input: es
+[2026-02-04 16:11:35] [INFO] [JS] Generated Name: Clara Sanz
+[2026-02-04 16:11:36] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:36] [INFO] [JS] Input: es
+[2026-02-04 16:11:36] [INFO] [JS] Generated Name: Carlos Diaz
+[2026-02-04 16:11:37] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:37] [INFO] [JS] Input: es
+[2026-02-04 16:11:37] [INFO] [JS] Generated Name: Juana Fuentes
+[2026-02-04 16:11:39] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:39] [INFO] [JS] Input: es
+[2026-02-04 16:11:39] [INFO] [JS] Generated Name: Félix Lorenzo
+[2026-02-04 16:11:46] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:46] [INFO] [JS] Input: tv
+[2026-02-04 16:11:46] [INFO] [JS] Generating new name list...
+[2026-02-04 16:11:46] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:11:47] [INFO] [PY] 1000 First names found
+[2026-02-04 16:11:47] [INFO] [PY] Fetching last names...
+[2026-02-04 16:11:47] [INFO] [PY] 1000 Last names found
+[2026-02-04 16:11:47] [INFO] [PY] names.json created successfully
+[2026-02-04 16:11:47] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:11:47] [INFO] [PY] api - get_first_names
+[2026-02-04 16:11:47] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:11:47] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:11:47] [INFO] [PY] api - get_last_names
+[2026-02-04 16:11:47] [INFO] [JS] Generated Name: Jaime Pujari
+[2026-02-04 16:11:47] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:11:48] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:48] [INFO] [JS] Input: tv
+[2026-02-04 16:11:48] [INFO] [JS] Generated Name: Damjan Heino
+[2026-02-04 16:11:50] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:50] [INFO] [JS] Input: tv
+[2026-02-04 16:11:50] [INFO] [JS] Generated Name: Jeffery Brown
+[2026-02-04 16:11:50] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:50] [INFO] [JS] Generated Name: Bogdan Macdonald
+[2026-02-04 16:11:50] [INFO] [JS] Input: tv
+[2026-02-04 16:11:51] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:51] [INFO] [JS] Input: tv
+[2026-02-04 16:11:51] [INFO] [JS] Generated Name: Ailo Hanson
+[2026-02-04 16:11:54] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:54] [INFO] [JS] Input: gb
+[2026-02-04 16:11:54] [INFO] [JS] Generating new name list...
+[2026-02-04 16:11:54] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:11:55] [INFO] [PY] 477 First names found
+[2026-02-04 16:11:55] [INFO] [PY] Fetching last names...
+[2026-02-04 16:11:55] [INFO] [PY] 307 Last names found
+[2026-02-04 16:11:55] [INFO] [PY] names.json created successfully
+[2026-02-04 16:11:55] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:11:55] [INFO] [PY] api - get_first_names
+[2026-02-04 16:11:55] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:11:55] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:11:55] [INFO] [PY] api - get_last_names
+[2026-02-04 16:11:55] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:11:55] [INFO] [JS] Generated Name: Nicholas Carter
+[2026-02-04 16:11:57] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:57] [INFO] [JS] Input: gb
+[2026-02-04 16:11:57] [INFO] [JS] Generated Name: Chester Hansen
+[2026-02-04 16:11:58] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:11:58] [INFO] [JS] Input: gb
+[2026-02-04 16:11:58] [INFO] [JS] Generated Name: Marion Obrien
+[2026-02-04 16:12:01] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:01] [INFO] [JS] Input: de
+[2026-02-04 16:12:01] [INFO] [JS] Generating new name list...
+[2026-02-04 16:12:01] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:12:01] [INFO] [PY] 1000 First names found
+[2026-02-04 16:12:01] [INFO] [PY] Fetching last names...
+[2026-02-04 16:12:01] [INFO] [PY] 1000 Last names found
+[2026-02-04 16:12:01] [INFO] [PY] names.json created successfully
+[2026-02-04 16:12:01] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:12:01] [INFO] [PY] api - get_first_names
+[2026-02-04 16:12:01] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:12:01] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:12:01] [INFO] [PY] api - get_last_names
+[2026-02-04 16:12:01] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:12:01] [INFO] [JS] Generated Name: Andrea Gebert
+[2026-02-04 16:12:03] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:03] [INFO] [JS] Input: de
+[2026-02-04 16:12:03] [INFO] [JS] Generated Name: Marcel Mühlberger
+[2026-02-04 16:12:04] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:04] [INFO] [JS] Input: de
+[2026-02-04 16:12:04] [INFO] [JS] Generated Name: Kevin Burkert
+[2026-02-04 16:12:04] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:04] [INFO] [JS] Input: de
+[2026-02-04 16:12:04] [INFO] [JS] Generated Name: Dominic Neumann
+[2026-02-04 16:12:04] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:04] [INFO] [JS] Input: de
+[2026-02-04 16:12:04] [INFO] [JS] Generated Name: Guntram Bruckner
+[2026-02-04 16:12:05] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:05] [INFO] [JS] Input: de
+[2026-02-04 16:12:05] [INFO] [JS] Generated Name: Frieda Ehrenberg
+[2026-02-04 16:12:05] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:05] [INFO] [JS] Input: de
+[2026-02-04 16:12:05] [INFO] [JS] Generated Name: Antonius Liedtke
+[2026-02-04 16:12:06] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:06] [INFO] [JS] Input: de
+[2026-02-04 16:12:06] [INFO] [JS] Generated Name: Hans-Ludwig Heil
+[2026-02-04 16:12:06] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:06] [INFO] [JS] Input: de
+[2026-02-04 16:12:06] [INFO] [JS] Generated Name: Friedericke Hüther
+[2026-02-04 16:12:07] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:07] [INFO] [JS] Input: de
+[2026-02-04 16:12:07] [INFO] [JS] Generated Name: Anselm Fromm
+[2026-02-04 16:12:07] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:07] [INFO] [JS] Input: de
+[2026-02-04 16:12:07] [INFO] [JS] Generated Name: Kaspar Karle
+[2026-02-04 16:12:07] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:07] [INFO] [JS] Input: de
+[2026-02-04 16:12:07] [INFO] [JS] Generated Name: Klaus-Werner Mauch
+[2026-02-04 16:12:07] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:07] [INFO] [JS] Input: de
+[2026-02-04 16:12:07] [INFO] [JS] Generated Name: Grzegorz Kowalewski
+[2026-02-04 16:12:08] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:08] [INFO] [JS] Input: de
+[2026-02-04 16:12:08] [INFO] [JS] Generated Name: Czeslaw Nußbaum
+[2026-02-04 16:12:08] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:08] [INFO] [JS] Input: de
+[2026-02-04 16:12:08] [INFO] [JS] Generated Name: Betty Pfaff
+[2026-02-04 16:12:08] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:08] [INFO] [JS] Input: de
+[2026-02-04 16:12:08] [INFO] [JS] Generated Name: Marco Möller
+[2026-02-04 16:12:14] [INFO] [PY] 'window' is closed!
+[2026-02-04 16:12:14] [INFO] [PY] end
+[2026-02-04 16:12:20] [INFO] [PY] 'window' is starting...!
+[2026-02-04 16:12:22] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 16:12:22] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-04 16:12:23] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:12:23] [INFO] [PY] 627 First names found
+[2026-02-04 16:12:23] [INFO] [PY] Fetching last names...
+[2026-02-04 16:12:23] [INFO] [PY] 306 Last names found
+[2026-02-04 16:12:23] [INFO] [PY] names.json created successfully
+[2026-02-04 16:12:23] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:12:23] [INFO] [PY] api - get_first_names
+[2026-02-04 16:12:23] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:12:23] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:12:23] [INFO] [PY] api - get_last_names
+[2026-02-04 16:12:23] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:12:30] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:30] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:12:30] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:12:30] [INFO] [JS] Generating new name list...
+[2026-02-04 16:12:30] [INFO] [PY] 1000 First names found
+[2026-02-04 16:12:30] [INFO] [PY] Fetching last names...
+[2026-02-04 16:12:30] [INFO] [PY] 1000 Last names found
+[2026-02-04 16:12:30] [INFO] [PY] names.json created successfully
+[2026-02-04 16:12:30] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:12:30] [INFO] [PY] api - get_first_names
+[2026-02-04 16:12:30] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:12:30] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:12:30] [INFO] [PY] api - get_last_names
+[2026-02-04 16:12:30] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:12:30] [INFO] [JS] Generated Name: Gabriel Forbord
+[2026-02-04 16:12:32] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:32] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:12:32] [INFO] [JS] Generated Name: Anneli Renard
+[2026-02-04 16:12:32] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:32] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:12:32] [INFO] [JS] Generated Name: Cindy Bryant
+[2026-02-04 16:12:33] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:33] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:12:33] [INFO] [JS] Generated Name: Hans-Josef Oquendo
+[2026-02-04 16:12:33] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:33] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:12:33] [INFO] [JS] Generated Name: Bob Ellis
+[2026-02-04 16:12:35] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:35] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:12:35] [INFO] [JS] Generated Name: Gonca Granados
+[2026-02-04 16:12:35] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:35] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:12:35] [INFO] [JS] Generated Name: Alix León
+[2026-02-04 16:12:36] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:36] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:12:36] [INFO] [JS] Generated Name: Fatma Protasyuk
+[2026-02-04 16:12:37] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:37] [INFO] [JS] Generated Name: Bronislava Contreras
+[2026-02-04 16:12:37] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:12:40] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:40] [INFO] [JS] Input: DE
+[2026-02-04 16:12:40] [INFO] [JS] Generating new name list...
+[2026-02-04 16:12:40] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:12:41] [INFO] [PY] 1000 First names found
+[2026-02-04 16:12:41] [INFO] [PY] Fetching last names...
+[2026-02-04 16:12:41] [INFO] [PY] 1000 Last names found
+[2026-02-04 16:12:41] [INFO] [PY] names.json created successfully
+[2026-02-04 16:12:41] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:12:41] [INFO] [PY] api - get_first_names
+[2026-02-04 16:12:41] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:12:41] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:12:41] [INFO] [PY] api - get_last_names
+[2026-02-04 16:12:41] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:12:41] [INFO] [JS] Generated Name: Alwina Neuhaus
+[2026-02-04 16:12:42] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:42] [INFO] [JS] Input: DE
+[2026-02-04 16:12:42] [INFO] [JS] Generated Name: Meta Giesecke
+[2026-02-04 16:12:43] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:43] [INFO] [JS] Generated Name: Alwin Karsten
+[2026-02-04 16:12:43] [INFO] [JS] Input: DE
+[2026-02-04 16:12:44] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:44] [INFO] [JS] Input: DE
+[2026-02-04 16:12:44] [INFO] [JS] Generated Name: Kunibert Kämmerer
+[2026-02-04 16:12:45] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:45] [INFO] [JS] Input: DE
+[2026-02-04 16:12:45] [INFO] [JS] Generated Name: Herlinde Geiger
+[2026-02-04 16:12:45] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:45] [INFO] [JS] Input: DE
+[2026-02-04 16:12:45] [INFO] [JS] Generated Name: Marian Andres
+[2026-02-04 16:12:47] [INFO] [JS] Input: DE
+[2026-02-04 16:12:47] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:47] [INFO] [JS] Generated Name: Annaliese Finger
+[2026-02-04 16:12:48] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:48] [INFO] [JS] Input: DE
+[2026-02-04 16:12:48] [INFO] [JS] Generated Name: Maxim Kirsch
+[2026-02-04 16:12:48] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:48] [INFO] [JS] Input: DE
+[2026-02-04 16:12:48] [INFO] [JS] Generated Name: Adelinde Hülsmann
+[2026-02-04 16:12:49] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:49] [INFO] [JS] Input: DE
+[2026-02-04 16:12:49] [INFO] [JS] Generated Name: Ernest De Vries
+[2026-02-04 16:12:51] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:51] [INFO] [JS] Input: DE
+[2026-02-04 16:12:51] [INFO] [JS] Generated Name: Karl-Georg Franck
+[2026-02-04 16:12:52] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:52] [INFO] [JS] Input: DE
+[2026-02-04 16:12:52] [INFO] [JS] Generated Name: Andrey Liebscher
+[2026-02-04 16:12:53] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:53] [INFO] [JS] Input: DE
+[2026-02-04 16:12:53] [INFO] [JS] Generated Name: Hauke Möhring
+[2026-02-04 16:12:54] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:12:54] [INFO] [JS] Input: DE
+[2026-02-04 16:12:54] [INFO] [JS] Generated Name: Mina Fix
+[2026-02-04 16:12:55] [INFO] [PY] 'window' is closed!
+[2026-02-04 16:12:55] [INFO] [PY] end
+[2026-02-04 16:19:00] [INFO] [PY] 'window' is starting...!
+[2026-02-04 16:19:03] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 16:19:05] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-04 16:19:05] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:19:06] [INFO] [PY] 632 First names found
+[2026-02-04 16:19:06] [INFO] [PY] Fetching last names...
+[2026-02-04 16:19:06] [INFO] [PY] 305 Last names found
+[2026-02-04 16:19:06] [INFO] [PY] names.json created successfully
+[2026-02-04 16:19:06] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:19:06] [INFO] [PY] api - get_first_names
+[2026-02-04 16:19:06] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:19:06] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:19:06] [INFO] [PY] api - get_last_names
+[2026-02-04 16:19:06] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:19:07] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:19:07] [INFO] [JS] Input: 
+[2026-02-04 16:19:07] [INFO] [JS] Generated Name: Robin Butler
+[2026-02-04 16:19:09] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:19:09] [INFO] [JS] Input: 
+[2026-02-04 16:19:09] [INFO] [JS] Generated Name: Mae Jimenez
+[2026-02-04 16:19:16] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:19:16] [INFO] [JS] Input: Deutsch
+[2026-02-04 16:19:16] [INFO] [JS] Generating new name list...
+[2026-02-04 16:19:16] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:19:16] [INFO] [PY] 619 First names found
+[2026-02-04 16:19:16] [INFO] [PY] Fetching last names...
+[2026-02-04 16:19:16] [INFO] [PY] 306 Last names found
+[2026-02-04 16:19:16] [INFO] [PY] names.json created successfully
+[2026-02-04 16:19:16] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:19:16] [INFO] [PY] api - get_first_names
+[2026-02-04 16:19:16] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:19:16] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:19:16] [INFO] [PY] api - get_last_names
+[2026-02-04 16:19:16] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:19:16] [INFO] [JS] Generated Name: Nora Gutierrez
+[2026-02-04 16:19:19] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:19:19] [INFO] [JS] Input: Deutsch
+[2026-02-04 16:19:19] [INFO] [JS] Generated Name: Milton Reed
+[2026-02-04 16:19:20] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:19:20] [INFO] [JS] Input: Deutsch
+[2026-02-04 16:19:20] [INFO] [JS] Generated Name: Annette Simmmons
+[2026-02-04 16:19:21] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:19:21] [INFO] [JS] Input: Deutsch
+[2026-02-04 16:19:21] [INFO] [JS] Generated Name: Layla Mcdonalid
+[2026-02-04 16:19:24] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:19:24] [INFO] [JS] Input: Deutsch
+[2026-02-04 16:19:24] [INFO] [JS] Generated Name: Steve Kelley
+[2026-02-04 16:19:28] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:19:28] [INFO] [JS] Input: Deutsch
+[2026-02-04 16:19:28] [INFO] [JS] Generated Name: Esther Edwards
+[2026-02-04 16:19:29] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:19:29] [INFO] [JS] Input: Deutsch
+[2026-02-04 16:19:29] [INFO] [JS] Generated Name: Joann Rodriquez
+[2026-02-04 16:19:30] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:19:30] [INFO] [JS] Input: Deutsch
+[2026-02-04 16:19:30] [INFO] [JS] Generated Name: Kathryn Robinson
+[2026-02-04 16:19:31] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:19:31] [INFO] [JS] Input: Deutsch
+[2026-02-04 16:19:31] [INFO] [JS] Generated Name: Sally Robinson
+[2026-02-04 16:19:32] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:19:32] [INFO] [JS] Input: Deutsch
+[2026-02-04 16:19:32] [INFO] [JS] Generated Name: Monica Shelton
+[2026-02-04 16:19:32] [INFO] [JS] Input: Deutsch
+[2026-02-04 16:19:32] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:19:32] [INFO] [JS] Generated Name: Tristan Daniels
+[2026-02-04 16:19:33] [INFO] [JS] Input: Deutsch
+[2026-02-04 16:19:33] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:19:33] [INFO] [JS] Generated Name: Tony Ramos
+[2026-02-04 16:19:34] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:19:34] [INFO] [JS] Input: Deutsch
+[2026-02-04 16:19:34] [INFO] [JS] Generated Name: Patrick Cunningham
+[2026-02-04 16:19:39] [INFO] [PY] 'window' is closed!
+[2026-02-04 16:19:39] [INFO] [PY] end
+[2026-02-04 16:20:22] [INFO] [PY] 'window' is starting...!
+[2026-02-04 16:20:24] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 16:20:25] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-04 16:20:25] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:20:25] [INFO] [PY] Names Nation: us
+[2026-02-04 16:20:26] [INFO] [PY] 621 First names found
+[2026-02-04 16:20:26] [INFO] [PY] Fetching last names...
+[2026-02-04 16:20:26] [INFO] [PY] 306 Last names found
+[2026-02-04 16:20:26] [INFO] [PY] names.json created successfully
+[2026-02-04 16:20:26] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:20:26] [INFO] [PY] api - get_first_names
+[2026-02-04 16:20:26] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:20:26] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:20:26] [INFO] [PY] api - get_last_names
+[2026-02-04 16:20:26] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:20:32] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:20:32] [INFO] [JS] Input: DE
+[2026-02-04 16:20:32] [INFO] [JS] Generating new name list...
+[2026-02-04 16:20:32] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:20:32] [INFO] [PY] Names Nation: de
+[2026-02-04 16:20:33] [INFO] [PY] 1000 First names found
+[2026-02-04 16:20:33] [INFO] [PY] Fetching last names...
+[2026-02-04 16:20:33] [INFO] [PY] 1000 Last names found
+[2026-02-04 16:20:33] [INFO] [PY] names.json created successfully
+[2026-02-04 16:20:33] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:20:33] [INFO] [PY] api - get_first_names
+[2026-02-04 16:20:33] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:20:33] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:20:33] [INFO] [PY] api - get_last_names
+[2026-02-04 16:20:33] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:20:33] [INFO] [JS] Generated Name: Gerdi Heinemann
+[2026-02-04 16:20:38] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:20:38] [INFO] [JS] Input: Deutsch
+[2026-02-04 16:20:38] [INFO] [JS] Generating new name list...
+[2026-02-04 16:20:38] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:20:38] [INFO] [PY] Names Nation: us
+[2026-02-04 16:20:39] [INFO] [PY] 632 First names found
+[2026-02-04 16:20:39] [INFO] [PY] Fetching last names...
+[2026-02-04 16:20:39] [INFO] [PY] 305 Last names found
+[2026-02-04 16:20:39] [INFO] [PY] names.json created successfully
+[2026-02-04 16:20:39] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:20:39] [INFO] [PY] api - get_first_names
+[2026-02-04 16:20:39] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:20:39] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:20:39] [INFO] [PY] api - get_last_names
+[2026-02-04 16:20:39] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:20:39] [INFO] [JS] Generated Name: Lloyd Perry
+[2026-02-04 16:20:49] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:20:49] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:20:49] [INFO] [JS] Generating new name list...
+[2026-02-04 16:20:49] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:20:49] [INFO] [PY] Names Nation: de
+[2026-02-04 16:20:49] [INFO] [PY] 1000 First names found
+[2026-02-04 16:20:49] [INFO] [PY] Fetching last names...
+[2026-02-04 16:20:49] [INFO] [PY] 1000 Last names found
+[2026-02-04 16:20:49] [INFO] [PY] names.json created successfully
+[2026-02-04 16:20:49] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:20:49] [INFO] [PY] api - get_first_names
+[2026-02-04 16:20:49] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:20:49] [INFO] [PY] api - get_last_names
+[2026-02-04 16:20:49] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:20:49] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:20:49] [INFO] [JS] Generated Name: Ewa Klement
+[2026-02-04 16:20:54] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:20:54] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:20:54] [INFO] [JS] Generated Name: Francesco Nadler
+[2026-02-04 16:20:56] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:20:56] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:20:56] [INFO] [JS] Generated Name: Falk Kliem
+[2026-02-04 16:20:57] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:20:57] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:20:57] [INFO] [JS] Generated Name: Herbert Kühnle
+[2026-02-04 16:20:58] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:20:58] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:20:58] [INFO] [JS] Generated Name: Hanspeter Domke
+[2026-02-04 16:20:59] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:20:59] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:20:59] [INFO] [JS] Generated Name: Mirjam Ferstl
+[2026-02-04 16:20:59] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:20:59] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:20:59] [INFO] [JS] Generated Name: Emin Drewes
+[2026-02-04 16:21:04] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:21:04] [INFO] [JS] Input: Italien
+[2026-02-04 16:21:04] [INFO] [JS] Generating new name list...
+[2026-02-04 16:21:04] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:21:04] [INFO] [PY] Names Nation: it
+[2026-02-04 16:21:05] [INFO] [PY] 1000 First names found
+[2026-02-04 16:21:05] [INFO] [PY] Fetching last names...
+[2026-02-04 16:21:05] [INFO] [PY] 1000 Last names found
+[2026-02-04 16:21:05] [INFO] [PY] names.json created successfully
+[2026-02-04 16:21:05] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:21:05] [INFO] [PY] api - get_first_names
+[2026-02-04 16:21:05] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:21:05] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:21:05] [INFO] [PY] api - get_last_names
+[2026-02-04 16:21:05] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:21:05] [INFO] [JS] Generated Name: August Jarvela
+[2026-02-04 16:21:07] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:21:07] [INFO] [JS] Input: Italien
+[2026-02-04 16:21:07] [INFO] [JS] Generated Name: Müge Molina
+[2026-02-04 16:21:08] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:21:08] [INFO] [JS] Input: Italien
+[2026-02-04 16:21:08] [INFO] [JS] Generated Name: Eric Beekelaar
+[2026-02-04 16:21:08] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:21:08] [INFO] [JS] Input: Italien
+[2026-02-04 16:21:08] [INFO] [JS] Generated Name: Amaury Petersen
+[2026-02-04 16:21:09] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:21:09] [INFO] [JS] Input: Italien
+[2026-02-04 16:21:09] [INFO] [JS] Generated Name: Kurt Schardt
+[2026-02-04 16:21:14] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:21:14] [INFO] [JS] Input: Irland
+[2026-02-04 16:21:14] [INFO] [JS] Generating new name list...
+[2026-02-04 16:21:14] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:21:14] [INFO] [PY] Names Nation: us
+[2026-02-04 16:21:14] [INFO] [PY] 626 First names found
+[2026-02-04 16:21:14] [INFO] [PY] Fetching last names...
+[2026-02-04 16:21:14] [INFO] [PY] 305 Last names found
+[2026-02-04 16:21:14] [INFO] [PY] names.json created successfully
+[2026-02-04 16:21:14] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:21:14] [INFO] [PY] api - get_first_names
+[2026-02-04 16:21:14] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:21:14] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:21:14] [INFO] [PY] api - get_last_names
+[2026-02-04 16:21:14] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:21:14] [INFO] [JS] Generated Name: Bertha Hughes
+[2026-02-04 16:21:21] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:21:21] [INFO] [JS] Generating new name list...
+[2026-02-04 16:21:21] [INFO] [JS] Input: England
+[2026-02-04 16:21:21] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:21:21] [INFO] [PY] Names Nation: gb
+[2026-02-04 16:21:22] [INFO] [PY] 481 First names found
+[2026-02-04 16:21:22] [INFO] [PY] Fetching last names...
+[2026-02-04 16:21:22] [INFO] [PY] 306 Last names found
+[2026-02-04 16:21:22] [INFO] [PY] names.json created successfully
+[2026-02-04 16:21:22] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:21:22] [INFO] [PY] api - get_first_names
+[2026-02-04 16:21:22] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:21:22] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:21:22] [INFO] [PY] api - get_last_names
+[2026-02-04 16:21:22] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:21:22] [INFO] [JS] Generated Name: Thomas Rodriguez
+[2026-02-04 16:21:25] [INFO] [JS] Input: England
+[2026-02-04 16:21:25] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:21:25] [INFO] [JS] Generated Name: Nolan Matthews
+[2026-02-04 16:21:31] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:21:31] [INFO] [JS] Input: Schweden
+[2026-02-04 16:21:31] [INFO] [JS] Generating new name list...
+[2026-02-04 16:21:31] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:21:31] [INFO] [PY] Names Nation: se
+[2026-02-04 16:21:32] [INFO] [PY] 1000 First names found
+[2026-02-04 16:21:32] [INFO] [PY] Fetching last names...
+[2026-02-04 16:21:32] [INFO] [PY] 1000 Last names found
+[2026-02-04 16:21:32] [INFO] [PY] names.json created successfully
+[2026-02-04 16:21:32] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:21:32] [INFO] [PY] api - get_first_names
+[2026-02-04 16:21:32] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:21:32] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:21:32] [INFO] [PY] api - get_last_names
+[2026-02-04 16:21:32] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:21:32] [INFO] [JS] Generated Name: Florence Filipchenko
+[2026-02-04 16:21:35] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:21:35] [INFO] [JS] Input: Schweden
+[2026-02-04 16:21:35] [INFO] [JS] Generated Name: Maja List
+[2026-02-04 16:21:41] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:21:41] [INFO] [JS] Input: Norwegen
+[2026-02-04 16:21:41] [INFO] [JS] Generating new name list...
+[2026-02-04 16:21:41] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:21:41] [INFO] [PY] Names Nation: no
+[2026-02-04 16:21:41] [INFO] [PY] 1000 First names found
+[2026-02-04 16:21:41] [INFO] [PY] Fetching last names...
+[2026-02-04 16:21:41] [INFO] [PY] 1000 Last names found
+[2026-02-04 16:21:41] [INFO] [PY] names.json created successfully
+[2026-02-04 16:21:41] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:21:41] [INFO] [PY] api - get_first_names
+[2026-02-04 16:21:41] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:21:41] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:21:41] [INFO] [PY] api - get_last_names
+[2026-02-04 16:21:41] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:21:41] [INFO] [JS] Generated Name: Aksel Grindhaug
+[2026-02-04 16:21:51] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:21:51] [INFO] [JS] Input: Schweitz
+[2026-02-04 16:21:51] [INFO] [JS] Generating new name list...
+[2026-02-04 16:21:51] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:21:51] [INFO] [PY] Names Nation: us
+[2026-02-04 16:21:52] [INFO] [PY] 623 First names found
+[2026-02-04 16:21:52] [INFO] [PY] Fetching last names...
+[2026-02-04 16:21:52] [INFO] [PY] 306 Last names found
+[2026-02-04 16:21:52] [INFO] [PY] names.json created successfully
+[2026-02-04 16:21:52] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:21:52] [INFO] [PY] api - get_first_names
+[2026-02-04 16:21:52] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:21:52] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:21:52] [INFO] [PY] api - get_last_names
+[2026-02-04 16:21:52] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:21:52] [INFO] [JS] Generated Name: Erin Kim
+[2026-02-04 16:21:55] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:21:55] [INFO] [JS] Input: Schwitz
+[2026-02-04 16:21:55] [INFO] [JS] Generating new name list...
+[2026-02-04 16:21:55] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:21:55] [INFO] [PY] Names Nation: us
+[2026-02-04 16:22:01] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:22:01] [INFO] [JS] Input: Schwitz
+[2026-02-04 16:22:01] [INFO] [JS] Generating new name list...
+[2026-02-04 16:22:01] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:22:01] [INFO] [PY] Names Nation: us
+[2026-02-04 16:22:02] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:22:02] [INFO] [JS] Input: Schwitz
+[2026-02-04 16:22:02] [INFO] [JS] Generating new name list...
+[2026-02-04 16:22:02] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:22:02] [INFO] [PY] Names Nation: us
+[2026-02-04 16:22:03] [INFO] [JS] Input: Schwitz
+[2026-02-04 16:22:03] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:22:03] [INFO] [JS] Generating new name list...
+[2026-02-04 16:22:03] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:22:03] [INFO] [PY] Names Nation: us
+[2026-02-04 16:22:12] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:22:12] [INFO] [JS] Input: Österreich
+[2026-02-04 16:22:12] [INFO] [JS] Generating new name list...
+[2026-02-04 16:22:12] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:22:12] [INFO] [PY] Names Nation: at
+[2026-02-04 16:22:15] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:22:15] [INFO] [JS] Input: Österreich
+[2026-02-04 16:22:15] [INFO] [JS] Generating new name list...
+[2026-02-04 16:22:15] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:22:15] [INFO] [PY] Names Nation: at
+[2026-02-04 16:22:18] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:22:18] [INFO] [JS] Input: de
+[2026-02-04 16:22:18] [INFO] [JS] Generating new name list...
+[2026-02-04 16:22:18] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:22:18] [INFO] [PY] Names Nation: de
+[2026-02-04 16:56:19] [INFO] [PY] 'window' is starting...!
+[2026-02-04 16:56:21] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 16:56:23] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-04 16:56:23] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:56:23] [INFO] [PY] Names Nation: us
+[2026-02-04 16:56:23] [INFO] [PY] 629 First names found
+[2026-02-04 16:56:23] [INFO] [PY] Fetching last names...
+[2026-02-04 16:56:23] [INFO] [PY] 306 Last names found
+[2026-02-04 16:56:23] [INFO] [PY] names.json created successfully
+[2026-02-04 16:56:23] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:56:23] [INFO] [PY] api - get_first_names
+[2026-02-04 16:56:23] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:56:23] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:56:23] [INFO] [PY] api - get_last_names
+[2026-02-04 16:56:23] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:56:28] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:56:28] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:56:28] [INFO] [JS] Generating new name list...
+[2026-02-04 16:56:28] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:56:28] [INFO] [PY] Names Nation: de
+[2026-02-04 16:56:29] [INFO] [PY] 1000 First names found
+[2026-02-04 16:56:29] [INFO] [PY] Fetching last names...
+[2026-02-04 16:56:29] [INFO] [PY] 1000 Last names found
+[2026-02-04 16:56:29] [INFO] [PY] names.json created successfully
+[2026-02-04 16:56:29] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:56:29] [INFO] [PY] api - get_first_names
+[2026-02-04 16:56:29] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:56:29] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:56:29] [INFO] [PY] api - get_last_names
+[2026-02-04 16:56:29] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:56:29] [INFO] [JS] Generated Name: Calogero Hohn
+[2026-02-04 16:56:30] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:56:30] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:56:30] [INFO] [JS] Generated Name: Catherine Hornig
+[2026-02-04 16:56:31] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:56:31] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:56:31] [INFO] [JS] Generated Name: Ana Naß
+[2026-02-04 16:56:32] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:56:32] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:56:32] [INFO] [JS] Generated Name: Eva Michel
+[2026-02-04 16:56:32] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:56:32] [INFO] [JS] Input: Deutschland
+[2026-02-04 16:56:32] [INFO] [JS] Generated Name: Dörthe Bartels
+[2026-02-04 16:56:36] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:56:36] [INFO] [JS] Input: us
+[2026-02-04 16:56:36] [INFO] [JS] Generating new name list...
+[2026-02-04 16:56:36] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:56:36] [INFO] [PY] Names Nation: us
+[2026-02-04 16:56:37] [INFO] [PY] 621 First names found
+[2026-02-04 16:56:37] [INFO] [PY] Fetching last names...
+[2026-02-04 16:56:37] [INFO] [PY] 305 Last names found
+[2026-02-04 16:56:37] [INFO] [PY] names.json created successfully
+[2026-02-04 16:56:37] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:56:37] [INFO] [PY] api - get_first_names
+[2026-02-04 16:56:37] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:56:37] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:56:37] [INFO] [PY] api - get_last_names
+[2026-02-04 16:56:37] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:56:37] [INFO] [JS] Generated Name: Kathryn Pearson
+[2026-02-04 16:56:45] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:56:45] [INFO] [JS] Input: us
+[2026-02-04 16:56:45] [INFO] [JS] Generated Name: Lisa Robinson
+[2026-02-04 16:56:45] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:56:45] [INFO] [JS] Input: us
+[2026-02-04 16:56:45] [INFO] [JS] Generated Name: Darlene Thomas
+[2026-02-04 16:56:46] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:56:46] [INFO] [JS] Input: us
+[2026-02-04 16:56:46] [INFO] [JS] Generated Name: Ian Griffin
+[2026-02-04 16:56:47] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:56:47] [INFO] [JS] Input: us
+[2026-02-04 16:56:47] [INFO] [JS] Generated Name: Tony Peters
+[2026-02-04 16:56:47] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:56:47] [INFO] [JS] Input: us
+[2026-02-04 16:56:47] [INFO] [JS] Generated Name: Victor Webb
+[2026-02-04 16:57:05] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:57:05] [INFO] [JS] Input: us
+[2026-02-04 16:57:05] [INFO] [JS] Generated Name: Earl Andrews
+[2026-02-04 16:57:06] [INFO] [JS] Generate Name Button clicked!
+[2026-02-04 16:57:06] [INFO] [JS] Input: us
+[2026-02-04 16:57:06] [INFO] [JS] Generated Name: Jared Simmons
+[2026-02-04 16:57:34] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 16:57:34] [INFO] [JS] Navigating to index.html page
+[2026-02-04 16:57:36] [INFO] [JS] Navigating to rnd_gen.html page
+[2026-02-04 16:57:37] [INFO] [JS] Navigating to index.html page
+[2026-02-04 16:57:46] [INFO] [PY] 'window' is closed!
+[2026-02-04 16:57:46] [INFO] [PY] end
+[2026-02-04 16:59:05] [INFO] [PY] 'window' is starting...!
+[2026-02-04 16:59:07] [INFO] [PY] 'window' is closed!
+[2026-02-04 16:59:07] [INFO] [PY] end
+[2026-02-04 16:59:14] [INFO] [PY] 'window' is starting...!
+[2026-02-04 16:59:17] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-04 16:59:17] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:59:17] [INFO] [PY] Names Nation: us
+[2026-02-04 16:59:17] [INFO] [PY] 628 First names found
+[2026-02-04 16:59:17] [INFO] [PY] Fetching last names...
+[2026-02-04 16:59:17] [INFO] [PY] 306 Last names found
+[2026-02-04 16:59:17] [INFO] [PY] names.json created successfully
+[2026-02-04 16:59:17] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:59:17] [INFO] [PY] api - get_first_names
+[2026-02-04 16:59:17] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:59:17] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:59:17] [INFO] [PY] api - get_last_names
+[2026-02-04 16:59:17] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:59:18] [INFO] [JS] Navigating to index.html page
+[2026-02-04 16:59:19] [INFO] [JS] Navigating to rnd_num.html page
+[2026-02-04 16:59:20] [INFO] [JS] Navigating to index.html page
+[2026-02-04 16:59:21] [INFO] [JS] Navigating to rnd_name.html page
+[2026-02-04 16:59:21] [INFO] [PY] First and Last Names Fetcher started
+[2026-02-04 16:59:21] [INFO] [PY] Names Nation: us
+[2026-02-04 16:59:21] [INFO] [PY] 617 First names found
+[2026-02-04 16:59:21] [INFO] [PY] Fetching last names...
+[2026-02-04 16:59:21] [INFO] [PY] 306 Last names found
+[2026-02-04 16:59:21] [INFO] [PY] names.json created successfully
+[2026-02-04 16:59:21] [INFO] [JS] Loading first names from API...
+[2026-02-04 16:59:21] [INFO] [PY] api - get_first_names
+[2026-02-04 16:59:21] [INFO] [JS] First names loaded successfully.
+[2026-02-04 16:59:21] [INFO] [JS] Loading last names from API...
+[2026-02-04 16:59:21] [INFO] [PY] api - get_last_names
+[2026-02-04 16:59:21] [INFO] [JS] Last names loaded successfully.
+[2026-02-04 16:59:22] [INFO] [JS] Navigating to index.html page
+[2026-02-04 16:59:22] [INFO] [JS] Navigating to settings.html page
+[2026-02-04 16:59:25] [INFO] [JS] Navigating to index.html page
+[2026-02-04 16:59:26] [INFO] [JS] Navigating to settings.html page
+[2026-02-04 16:59:34] [INFO] [JS] Save Button clicked!
+[2026-02-04 16:59:35] [INFO] [JS] Navigating to index.html page
+[2026-02-04 16:59:36] [INFO] [JS] Exit Button clicked!
+[2026-02-04 16:59:36] [INFO] [PY] api - exit
+[2026-02-04 16:59:36] [INFO] [PY] 'window' can be closed!
+[2026-02-04 16:59:36] [INFO] [PY] 'window' is closed!
+[2026-02-04 16:59:36] [INFO] [PY] end

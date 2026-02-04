@@ -11,19 +11,20 @@ class API:
     def __init__(self, window=None):
         self.window = window
 
+    def create_name_list(self, nats):
+        create_names_file(nats=nats)
+
+
     def get_first_names(self):
             py_log("api - get_first_names")
-            
+        
             try:
                 with open(os.path.join(os.path.dirname(__file__), "names.json"), "r", encoding="utf-8") as f:
                     data = json.load(f)
                     first_names = data.get("first_names", [])
             except (FileNotFoundError, json.JSONDecodeError):
                 py_log("names.json not found or invalid, creating it …")
-                create_names_file()  # deine Funktion, die names.json erstellt
-                with open(os.path.join(os.path.dirname(__file__), "names.json"), "r", encoding="utf-8") as f:
-                    data = json.load(f)
-                    first_names = data.get("first_names", [])
+                return {}
 
             return first_names
 
@@ -36,10 +37,7 @@ class API:
                 last_names = data.get("last_names", [])
         except (FileNotFoundError, json.JSONDecodeError):
             py_log("names.json not found or invalid, creating it …")
-            create_names_file()
-            with open(os.path.join(os.path.dirname(__file__), "names.json"), "r", encoding="utf-8") as f:
-                data = json.load(f)
-                last_names = data.get("last_names", [])
+            return {}
 
         return last_names
     

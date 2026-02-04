@@ -1,7 +1,7 @@
 @import url('variables.css');
 
 /* Number Input */
-input[type="number"] {
+input {
     padding: 10px;
     margin: 5px 0;
     border: 1px solid var(--border-color);
@@ -11,13 +11,13 @@ input[type="number"] {
     transition: all 0.3s ease;
 }
 
-input[type="number"]:hover {
+input:hover {
     border-color: var(--accent);
     box-shadow: var(--shadow);
     transform: scale(1.05);
 }
 
-input[type="number"]:focus {
+input:focus {
     outline: 2px solid var(--accent-strong);
     outline-offset: 2px;
     transform: scale(1);
